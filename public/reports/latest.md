@@ -1,6 +1,6 @@
 # CleanupSignal — environmental project brief
 
-Generated: 2026-11-29T10:28:24Z
+Generated: 2026-11-29T19:17:33Z
 
 Funding signals are announced grant selections, not executed awards, open bids or available contractor funds. Check official notices before acting.
 
@@ -8,41 +8,40 @@ Coverage: Maryland, Virginia and DC. DC may have no verified records.
 
 ## Source health
 
-- EPA FY2026 Maryland selections: verified; checked 2026-11-29T10:28:24Z
-- EPA FY2026 Virginia selections: verified; checked 2026-11-29T10:28:24Z
+- EPA FY2026 Maryland selections: verified; checked 2026-11-29T19:17:33Z
+- EPA FY2026 Virginia selections: verified; checked 2026-11-29T19:17:33Z
 - SAM.gov opportunities API: verified; checked 2026-11-29T10:28:24Z
 
 ## Latest refresh
 
-Compared with: 2026-11-29T02:07:20Z
+Compared with: 2026-11-29T10:28:24Z
 0 new records; 1 materially changed records.
 No new records discovered in this refresh.
 
-- Annapolis public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Danville public bid board: degraded; last attempt 2026-11-29T10:28:24Z
+- Annapolis public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Danville public bid board: checked; last attempt 2026-11-29T19:17:33Z
 - Maryland eMMA: manual; last attempt manual reference only
 - Virginia eVA: manual; last attempt manual reference only
 - Anne Arundel County / Harbor: manual; last attempt manual reference only
-- D.C. OCP public solicitations: checked; last attempt 2026-11-29T10:28:24Z
-- Warrenton public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Frederick County public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Lynchburg public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Franklin County public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Harford County official open opportunities: checked; last attempt 2026-11-29T10:28:24Z
-- Caroline County public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Fredericksburg public bid board: degraded; last attempt 2026-11-29T10:28:24Z
-- Loudoun County public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Wicomico County public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Hampton public bid board: degraded; last attempt 2026-11-29T10:28:24Z
+- D.C. OCP public solicitations: checked; last attempt 2026-11-29T19:17:33Z
+- Warrenton public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Frederick County public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Lynchburg public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Franklin County public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Harford County official open opportunities: checked; last attempt 2026-11-29T19:17:33Z
+- Caroline County public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Fredericksburg public bid board: degraded; last attempt 2026-11-29T19:17:33Z
+- Loudoun County public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Wicomico County public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Hampton public bid board: degraded; last attempt 2026-11-29T19:17:33Z
 - EPA national Brownfields selection discovery: checked; last attempt 2026-11-29T10:28:24Z
-- Montgomery County official active-solicitation feed: checked; last attempt 2026-11-29T10:28:24Z
-- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-11-29T10:28:24Z
-- Salem public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Town of La Plata public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Queen Anne’s County public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Suffolk public bid board: checked; last attempt 2026-11-29T10:28:24Z
-- Falls Church public bid board: checked; last attempt 2026-11-29T10:28:24Z
-Attention: danville-bids: source HTTP failure 500
+- Montgomery County official active-solicitation feed: checked; last attempt 2026-11-29T19:17:33Z
+- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-11-29T19:17:33Z
+- Salem public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Town of La Plata public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Queen Anne’s County public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Suffolk public bid board: checked; last attempt 2026-11-29T19:17:33Z
+- Falls Church public bid board: checked; last attempt 2026-11-29T19:17:33Z
 Attention: fredericksburg-bids: source HTTP failure 403
 Attention: hampton-bids: source HTTP failure 403
 
@@ -80,7 +79,7 @@ Status note: Review all official documents and amendments before responding.
 
 ### IFB-26-27-004 AA-Demo 6 Properties Bid Tab
 
-VA · Current status unconfirmed · stale
+VA · Current status unconfirmed · verified
 
 Administrative procurement activity: IFB-26-27-004 AA-Demo 6 Properties Bid Tab
 
@@ -90,7 +89,7 @@ Next step: Confirm current procurement status and remaining scope with the purch
 
 Source: https://www.danville-va.gov/bids.aspx?bidID=4194
 
-Status note: Latest source check failed. Current bid status is unconfirmed.
+Status note: Administrative posting or conflicting source labels; not a verified invitation to bid.
 
 
 ### RFP-26-27-018-Wastewater Sludge Removal Dewatering Transportation and Land Application
@@ -105,7 +104,7 @@ Next step: Confirm current procurement status and remaining scope with the purch
 
 Source: https://www.danville-va.gov/bids.aspx?bidID=4232
 
-Status note: Latest source check failed. Current bid status is unconfirmed.
+Status note: No longer present on the checked listing; verify current status at the source.
 
 
 ### IFB 26-27-009 Southern Virginia Megasite at Berry Hill-McGruff Sewer Extension - Notice of Intent
@@ -120,7 +119,7 @@ Next step: Confirm current procurement status and remaining scope with the purch
 
 Source: https://www.danville-va.gov/bids.aspx?bidID=4234
 
-Status note: Latest source check failed. Current bid status is unconfirmed.
+Status note: No longer present on the checked listing; verify current status at the source.
 
 
 ### IFB 26-27-016 AA-Demo - 8 Properties - Bid Tab
@@ -135,12 +134,12 @@ Next step: Confirm current procurement status and remaining scope with the purch
 
 Source: https://www.danville-va.gov/bids.aspx?bidID=4238
 
-Status note: Latest source check failed. Current bid status is unconfirmed.
+Status note: No longer present on the checked listing; verify current status at the source.
 
 
 ### RFP-26-27-029-Sludge Press Rehabilitation Project
 
-VA · Current status unconfirmed · stale
+VA · Open solicitation · verified
 
 Local procurement notice. Pre Bid Attendee Sheet RFP-26-27-029 RFP-26-27-026-Sludge Press Rehabilitation Project Pre-Bid Friday November 13,2026 at 10:00AM Last Day for Questions Thursday November 19,2026, by 5:00PM Bid Opens Thursday December 3,2026, at 4:00PM
 
@@ -150,7 +149,7 @@ Next step: Review the official scope, eligibility, site visits, attachments and 
 
 Source: https://www.danville-va.gov/bids.aspx?bidID=4259
 
-Status note: Latest source check failed. Current bid status is unconfirmed.
+Status note: Review all official documents and amendments before responding.
 
 
 ### IFB 26-27-016 "Asbestos Abatement and Demolition - 8 Properties" - NOI
@@ -165,7 +164,7 @@ Next step: Confirm current procurement status and remaining scope with the purch
 
 Source: https://www.danville-va.gov/bids.aspx?bidID=4263
 
-Status note: Latest source check failed. Current bid status is unconfirmed.
+Status note: No longer present on the checked listing; verify current status at the source.
 
 
 ### FY26 Parkland Stormwater Retrofits - DPR V
