@@ -1,6 +1,6 @@
 # CleanupSignal — environmental project brief
 
-Generated: 2026-11-30T11:41:05Z
+Generated: 2026-12-01T02:14:00Z
 
 Funding signals are announced grant selections, not executed awards, open bids or available contractor funds. Check official notices before acting.
 
@@ -8,40 +8,40 @@ Coverage: Maryland, Virginia and DC. DC may have no verified records.
 
 ## Source health
 
-- EPA FY2026 Maryland selections: verified; checked 2026-11-30T11:41:05Z
-- EPA FY2026 Virginia selections: verified; checked 2026-11-30T11:41:05Z
+- EPA FY2026 Maryland selections: verified; checked 2026-12-01T02:14:00Z
+- EPA FY2026 Virginia selections: verified; checked 2026-12-01T02:14:00Z
 - SAM.gov opportunities API: verified; checked 2026-11-30T11:41:05Z
 
 ## Latest refresh
 
-Compared with: 2026-11-30T01:56:18Z
-0 new records; 0 materially changed records.
-No new records discovered in this refresh.
+Compared with: 2026-11-30T11:41:05Z
+1 new records; 0 materially changed records.
+New records may be administrative or closed postings; review their status.
 
-- Annapolis public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Danville public bid board: checked; last attempt 2026-11-30T11:41:05Z
+- Annapolis public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Danville public bid board: checked; last attempt 2026-12-01T02:14:00Z
 - Maryland eMMA: manual; last attempt manual reference only
 - Virginia eVA: manual; last attempt manual reference only
 - Anne Arundel County / Harbor: manual; last attempt manual reference only
-- D.C. OCP public solicitations: checked; last attempt 2026-11-30T11:41:05Z
-- Warrenton public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Frederick County public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Lynchburg public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Franklin County public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Harford County official open opportunities: checked; last attempt 2026-11-30T11:41:05Z
-- Caroline County public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Fredericksburg public bid board: degraded; last attempt 2026-11-30T11:41:05Z
-- Loudoun County public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Wicomico County public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Hampton public bid board: degraded; last attempt 2026-11-30T11:41:05Z
+- D.C. OCP public solicitations: checked; last attempt 2026-12-01T02:14:00Z
+- Warrenton public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Frederick County public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Lynchburg public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Franklin County public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Harford County official open opportunities: checked; last attempt 2026-12-01T02:14:00Z
+- Caroline County public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Fredericksburg public bid board: degraded; last attempt 2026-12-01T02:14:00Z
+- Loudoun County public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Wicomico County public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Hampton public bid board: degraded; last attempt 2026-12-01T02:14:00Z
 - EPA national Brownfields selection discovery: checked; last attempt 2026-11-30T11:41:05Z
-- Montgomery County official active-solicitation feed: checked; last attempt 2026-11-30T11:41:05Z
-- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-11-30T11:41:05Z
-- Salem public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Town of La Plata public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Queen Anne’s County public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Suffolk public bid board: checked; last attempt 2026-11-30T11:41:05Z
-- Falls Church public bid board: checked; last attempt 2026-11-30T11:41:05Z
+- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-01T02:14:00Z
+- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-01T02:14:00Z
+- Salem public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Town of La Plata public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Queen Anne’s County public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Suffolk public bid board: checked; last attempt 2026-12-01T02:14:00Z
+- Falls Church public bid board: checked; last attempt 2026-12-01T02:14:00Z
 Attention: fredericksburg-bids: source HTTP failure 403
 Attention: hampton-bids: source HTTP failure 403
 
@@ -548,6 +548,21 @@ Published selection amount: Not stated · Bid deadline: 2026-11-19T15:00:00-05:0
 Next step: Review the official scope, eligibility, site visits, attachments and amendments before deciding whether to bid.
 
 Source: https://www.salemva.gov/bids.aspx?bidID=95
+
+Status note: Review all official documents and amendments before responding.
+
+
+### Pomeroy Road Sanitary Sewer Improvements
+
+VA · Open solicitation · verified
+
+Local procurement notice. CITY OF SALEM, VIRGINIA CITY OF SALEM — PURCHASING DEPARTMENT 114 N. Broad Street Salem, Virginia 24153 POMEROY ROAD SANITARY SEWER IMPROVEMENTS LEGAL NOTICE / INVITATION TO BID General Notice City of Salem (Owner) is requesting Bids for the following: Pomeroy Road Sanitary Sewer Improvements (ITB #2027-027). Sealed Bids for this Invitation to Bid will be received at the Salem Purchasing Department located at 114 N. Broad Street, Salem, VA 24153, until Thursday, January 7, 2027, at 3:00 P.M. loc
+
+Published selection amount: Not stated · Bid deadline: 2027-01-07T15:00:00-05:00
+
+Next step: Review the official scope, eligibility, site visits, attachments and amendments before deciding whether to bid.
+
+Source: https://www.salemva.gov/bids.aspx?bidID=98
 
 Status note: Review all official documents and amendments before responding.
 
