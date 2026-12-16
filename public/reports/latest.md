@@ -1,6 +1,6 @@
 # CleanupSignal — environmental project brief
 
-Generated: 2026-12-15T12:42:17Z
+Generated: 2026-12-16T06:35:20Z
 
 Funding signals are announced grant selections, not executed awards, open bids or available contractor funds. Check official notices before acting.
 
@@ -8,40 +8,40 @@ Coverage: Maryland, Virginia and DC. DC may have no verified records.
 
 ## Source health
 
-- EPA FY2026 Maryland selections: verified; checked 2026-12-15T12:42:17Z
-- EPA FY2026 Virginia selections: verified; checked 2026-12-15T12:42:17Z
-- SAM.gov opportunities API: verified; checked 2026-12-14T15:42:22Z
+- EPA FY2026 Maryland selections: verified; checked 2026-12-16T06:35:20Z
+- EPA FY2026 Virginia selections: verified; checked 2026-12-16T06:35:20Z
+- SAM.gov opportunities API: verified; checked 2026-12-16T06:35:20Z
 
 ## Latest refresh
 
-Compared with: 2026-12-14T15:42:22Z
-1 new records; 0 materially changed records.
+Compared with: 2026-12-15T12:42:17Z
+2 new records; 3 materially changed records.
 New records may be administrative or closed postings; review their status.
 
-- Annapolis public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Danville public bid board: checked; last attempt 2026-12-15T12:42:17Z
+- Annapolis public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Danville public bid board: checked; last attempt 2026-12-16T06:35:20Z
 - Maryland eMMA: manual; last attempt manual reference only
 - Virginia eVA: manual; last attempt manual reference only
 - Anne Arundel County / Harbor: manual; last attempt manual reference only
-- D.C. OCP public solicitations: checked; last attempt 2026-12-15T12:42:17Z
-- Warrenton public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Frederick County public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Lynchburg public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Franklin County public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Harford County official open opportunities: checked; last attempt 2026-12-15T12:42:17Z
-- Caroline County public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Fredericksburg public bid board: degraded; last attempt 2026-12-15T12:42:17Z
-- Loudoun County public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Wicomico County public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Hampton public bid board: degraded; last attempt 2026-12-15T12:42:17Z
-- EPA national Brownfields selection discovery: checked; last attempt 2026-12-14T15:42:22Z
-- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-15T12:42:17Z
-- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-15T12:42:17Z
-- Salem public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Town of La Plata public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Queen Anne’s County public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Suffolk public bid board: checked; last attempt 2026-12-15T12:42:17Z
-- Falls Church public bid board: checked; last attempt 2026-12-15T12:42:17Z
+- D.C. OCP public solicitations: checked; last attempt 2026-12-16T06:35:20Z
+- Warrenton public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Frederick County public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Lynchburg public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Franklin County public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Harford County official open opportunities: checked; last attempt 2026-12-16T06:35:20Z
+- Caroline County public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Fredericksburg public bid board: degraded; last attempt 2026-12-16T06:35:20Z
+- Loudoun County public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Wicomico County public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Hampton public bid board: degraded; last attempt 2026-12-16T06:35:20Z
+- EPA national Brownfields selection discovery: checked; last attempt 2026-12-16T06:35:20Z
+- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-16T06:35:20Z
+- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-16T06:35:20Z
+- Salem public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Town of La Plata public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Queen Anne’s County public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Suffolk public bid board: checked; last attempt 2026-12-16T06:35:20Z
+- Falls Church public bid board: checked; last attempt 2026-12-16T06:35:20Z
 Attention: fredericksburg-bids: source HTTP failure 403
 Attention: hampton-bids: source HTTP failure 403
 
@@ -171,7 +171,7 @@ Status note: No longer present on the checked listing; verify current status at 
 
 VA · Open solicitation · verified
 
-Local procurement notice. IFB-26-27-028-AA-Demolition 7-Properties Walk-Thru Tuesday December 15,2026 at 9:00AM Last Day for Questions Monday December 21,2026, by 5:00PM Bid Opens Tuesday December 29,2026 at 11:00AM
+Local procurement notice. Pre Bid AA-Demo Walk-through Sheet IFB-26-27-028 IFB-26-27-028-AA-Demolition 7-Properties Walk-Thru Tuesday December 15,2026 at 9:00AM Last Day for Questions Monday December 21,2026, by 5:00PM Bid Opens Tuesday December 29,2026 at 11:00AM
 
 Published selection amount: Not stated · Bid deadline: 2026-12-29T11:00:00-05:00
 
@@ -255,6 +255,21 @@ Next step: Confirm scope, mandatory meetings, market restrictions and amendments
 Source: https://contracts.ocp.dc.gov/solicitations/details?id=Doc852234
 
 Status note: No longer present on the checked listing; verify current status at the source.
+
+
+### FY27 OCTO Digital Document Accessibility Remediation Services
+
+DC · Open solicitation · verified
+
+District procurement notice: FY27 OCTO Digital Document Accessibility Remediation Services. Market: Open. Review official procurement documents, registration, eligibility and amendments.
+
+Published selection amount: Not stated · Bid deadline: 2026-12-21T14:00:00-05:00
+
+Next step: Confirm scope, mandatory meetings, market restrictions and amendments with the contracting office before bidding.
+
+Source: https://contracts.ocp.dc.gov/solicitations/details?id=Doc859333
+
+Status note: Official portal status and closing date checked. Dates are interpreted in America/New_York; review amendments before responding.
 
 
 ### Resilience Authority of Annapolis and Anne Arundel County — cleanup
@@ -745,6 +760,21 @@ Next step: Confirm all dates, requirements and current notice status on SAM.gov 
 Source: https://sam.gov/opp/b88a1538330e4410b563084bb90970f4/view
 
 Status note: Current source unavailable or notice absent from the latest feed; check the official notice.
+
+
+### Asbestos Abatement Services and Lead Dust Cleaning & Remediation
+
+DC · Open solicitation · verified
+
+Federal environmental notice. Review the official scope, amendments, eligibility and attachments.
+
+Published selection amount: Not stated · Bid deadline: 2027-01-04T14:00:00-05:00
+
+Next step: Confirm all dates, requirements and current notice status on SAM.gov before acting.
+
+Source: https://sam.gov/opp/ea6bb70c20784a8792bed496899b7629/view
+
+Status note: None
 
 
 ### Procurement of a Smoke Remediation/Cleaning Service Contract

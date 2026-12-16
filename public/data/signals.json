@@ -1,27 +1,27 @@
 {
-  "generatedAt": "2026-12-15T12:42:17Z",
+  "generatedAt": "2026-12-16T06:35:20Z",
   "sources": [
     {
       "id": "epa-md-2026",
       "name": "EPA FY2026 Maryland selections",
       "url": "https://www.epa.gov/newsreleases/epa-announces-55-million-brownfields-grants-revitalize-communities-maryland",
-      "lastChecked": "2026-12-15T12:42:17Z",
+      "lastChecked": "2026-12-16T06:35:20Z",
       "status": "verified"
     },
     {
       "id": "epa-va-2026",
       "name": "EPA FY2026 Virginia selections",
       "url": "https://www.epa.gov/newsreleases/epa-announces-over-101-million-brownfields-grants-revitalize-communities-virginia",
-      "lastChecked": "2026-12-15T12:42:17Z",
+      "lastChecked": "2026-12-16T06:35:20Z",
       "status": "verified"
     },
     {
       "id": "sam",
       "name": "SAM.gov opportunities API",
       "url": "https://open.gsa.gov/api/get-opportunities-public-api/",
-      "lastChecked": "2026-12-14T15:42:22Z",
+      "lastChecked": "2026-12-16T06:35:20Z",
       "status": "verified",
-      "note": "Federal discovery runs at most once every 24 hours; last successful check 2026-12-14T15:42:22Z. Local and D.C. sources run hourly. Coverage: NAICS 541620 and 562910 in MD, VA and DC."
+      "note": "90-day national NAICS search, filtered to MD, VA and DC, for NAICS 541620 and 562910; federal notices only. Not comprehensive coverage."
     }
   ],
   "signals": [
@@ -41,7 +41,7 @@
       "sourceUrl": "https://www.carolinemd.org/bids.aspx?bidID=163",
       "summary": "Local procurement notice. INVITATION TO BID RFP# CCDPC2027-01 The County Commissioners of Caroline County, on behalf of the Caroline County Department of Planning and Codes, are accepting proposals for the engineering design and construction administration and inspection services for the first phase of the Greensboro Stormwater Management, Restoration and Resilience project. This phase includes the relocation of an existing pumping station and the electrical equipment out of floodplain, and demolition of the pump station",
       "nextStep": "Review the official scope, eligibility, site visits, attachments and amendments before deciding whether to bid.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "statusNote": "Review all official documents and amendments before responding.",
       "noticeType": "Local procurement notice",
@@ -93,7 +93,7 @@
         {
           "url": "https://www.carolinemd.org/DocumentCenter/View/12590",
           "title": "CCDPC2027-01 GREENSBORO PUMP STATION ATTACHMENTS",
-          "checkedAt": "2026-12-15T12:42:17Z",
+          "checkedAt": "2026-12-16T06:35:20Z",
           "status": "needs-review",
           "note": "Document exceeds the 6 MB extraction limit",
           "lastKnownSha256": null,
@@ -102,7 +102,7 @@
         {
           "url": "https://www.carolinemd.org/DocumentCenter/View/12650",
           "title": "CCDPC2027-01 ADDENDUM 1",
-          "checkedAt": "2026-12-15T12:42:17Z",
+          "checkedAt": "2026-12-16T06:35:20Z",
           "status": "extracted",
           "analysisVersion": 3,
           "sha256": "2931ad1472272aedf6bee7fb415ede2baa9c0062d88f7843c0c05dc28983ea88",
@@ -176,7 +176,7 @@
         "selected": 2,
         "extracted": 1,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-15T12:42:17Z"
+        "checkedAt": "2026-12-16T06:35:20Z"
       },
       "documentChanges": [],
       "changeHistory": [
@@ -378,7 +378,7 @@
       "sourceUrl": "https://www.carolinemd.org/bids.aspx?bidID=164",
       "summary": "Local procurement notice. INVITATION TO BID RFP# CCDPC2027-02 The County Commissioners of Caroline County, on behalf of the Caroline County Department of Planning and Codes, are accepting proposals for the engineering design and construction administration and inspection services for the second phase of the Greensboro Stormwater Management, Restoration and Resilience project. This phase includes implementing stormwater management best management practices (BMPs) at the site, including impervious surface removal, stream a",
       "nextStep": "Review the official scope, eligibility, site visits, attachments and amendments before deciding whether to bid.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "statusNote": "Review all official documents and amendments before responding.",
       "noticeType": "Local procurement notice",
@@ -430,7 +430,7 @@
         {
           "url": "https://www.carolinemd.org/DocumentCenter/View/12607",
           "title": "CCDPC2027-02 Invitation to Bid",
-          "checkedAt": "2026-12-15T12:42:17Z",
+          "checkedAt": "2026-12-16T06:35:20Z",
           "status": "extracted",
           "analysisVersion": 3,
           "sha256": "468a34a7594f80ee615adb5c5bb4d27f243ca34cfe3728fecf176a6099edc94b",
@@ -468,7 +468,7 @@
         {
           "url": "https://www.carolinemd.org/DocumentCenter/View/12649",
           "title": "CCDPC2027-02 ADDENDUM 1",
-          "checkedAt": "2026-12-15T12:42:17Z",
+          "checkedAt": "2026-12-16T06:35:20Z",
           "status": "extracted",
           "analysisVersion": 3,
           "sha256": "019e016e6c7c95b5f3af5dd61563f12a4df549f9602cf5f4ddf43ef20a06e708",
@@ -550,7 +550,7 @@
         "selected": 2,
         "extracted": 2,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-15T12:42:17Z"
+        "checkedAt": "2026-12-16T06:35:20Z"
       },
       "documentChanges": [],
       "changeHistory": [
@@ -752,7 +752,7 @@
       "sourceUrl": "https://www.danville-va.gov/bids.aspx?bidID=4194",
       "summary": "Administrative procurement activity: IFB-26-27-004 AA-Demo 6 Properties Bid Tab",
       "nextStep": "Confirm current procurement status and remaining scope with the purchasing office; this posting may be a results or responders notice.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "statusNote": "Administrative posting or conflicting source labels; not a verified invitation to bid.",
       "noticeType": "Administrative posting",
@@ -1394,9 +1394,9 @@
       "sourceId": "danville-bids",
       "sourceName": "Danville public bid board",
       "sourceUrl": "https://www.danville-va.gov/bids.aspx?bidID=4274",
-      "summary": "Local procurement notice. IFB-26-27-028-AA-Demolition 7-Properties Walk-Thru Tuesday December 15,2026 at 9:00AM Last Day for Questions Monday December 21,2026, by 5:00PM Bid Opens Tuesday December 29,2026 at 11:00AM",
+      "summary": "Local procurement notice. Pre Bid AA-Demo Walk-through Sheet IFB-26-27-028 IFB-26-27-028-AA-Demolition 7-Properties Walk-Thru Tuesday December 15,2026 at 9:00AM Last Day for Questions Monday December 21,2026, by 5:00PM Bid Opens Tuesday December 29,2026 at 11:00AM",
       "nextStep": "Review the official scope, eligibility, site visits, attachments and amendments before deciding whether to bid.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "statusNote": "Review all official documents and amendments before responding.",
       "noticeType": "Local procurement notice",
@@ -1404,23 +1404,27 @@
       "contactText": "Carol Henley Purchasing Director 427 Patton Street Danville, VA 24541 Phone : 434-799-6528 Option 4 Fax: 434-799-5102 E-Mail: purchasing@danvilleva.gov",
       "solicitationNumber": "26-27-028",
       "prebidMeeting": "",
-      "officialDescription": "IFB-26-27-028-AA-Demolition 7-Properties Walk-Thru Tuesday December 15,2026 at 9:00AM Last Day for Questions Monday December 21,2026, by 5:00PM Bid Opens Tuesday December 29,2026 at 11:00AM",
+      "officialDescription": "Pre Bid AA-Demo Walk-through Sheet IFB-26-27-028 IFB-26-27-028-AA-Demolition 7-Properties Walk-Thru Tuesday December 15,2026 at 9:00AM Last Day for Questions Monday December 21,2026, by 5:00PM Bid Opens Tuesday December 29,2026 at 11:00AM",
       "documents": [
         {
           "title": "26-27-028-AA-Demo 7 Properties-Final Post",
           "url": "https://www.danville-va.gov/DocumentCenter/View/40245"
+        },
+        {
+          "title": "Pre Bid AA-Demo Walk-through Sheet IFB-26-27-028",
+          "url": "https://www.danville-va.gov/DocumentCenter/View/40281"
         }
       ],
       "amendmentNotes": [],
       "requirementNotes": [],
       "prebidAttendance": "not-stated",
-      "documentReview": "0 of 1 linked documents have text excerpts from selected PDFs. Scans, oversized files and unselected attachments still require manual review. Official documents control.",
-      "evidenceFingerprint": "ae32d32ebe59f20d99213b821d0e6a307918923df896e40e03fe61ff5c12c887",
+      "documentReview": "0 of 2 linked documents have text excerpts from selected PDFs. Scans, oversized files and unselected attachments still require manual review. Official documents control.",
+      "evidenceFingerprint": "79d2e373858e9fd5d9c4dd8592f0b8a3cc1c001689efd3b2f3d8df51bdce96fa",
       "documentAnalysis": [
         {
           "url": "https://www.danville-va.gov/DocumentCenter/View/40245",
           "title": "26-27-028-AA-Demo 7 Properties-Final Post",
-          "checkedAt": "2026-12-15T12:42:17Z",
+          "checkedAt": "2026-12-16T06:35:20Z",
           "status": "needs-review",
           "note": "Document redirect changed its approved host",
           "lastKnownSha256": null,
@@ -1428,14 +1432,27 @@
         }
       ],
       "documentCoverage": {
-        "linked": 1,
+        "linked": 2,
         "selected": 1,
         "extracted": 0,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-15T12:42:17Z"
+        "checkedAt": "2026-12-16T06:35:20Z"
       },
-      "documentChanges": [],
-      "changeHistory": [],
+      "documentChanges": [
+        {
+          "kind": "document-added",
+          "title": "Pre Bid AA-Demo Walk-through Sheet IFB-26-27-028",
+          "url": "https://www.danville-va.gov/DocumentCenter/View/40281"
+        }
+      ],
+      "changeHistory": [
+        {
+          "at": "2026-12-16T06:35:20Z",
+          "kind": "document-added",
+          "title": "Pre Bid AA-Demo Walk-through Sheet IFB-26-27-028",
+          "url": "https://www.danville-va.gov/DocumentCenter/View/40281"
+        }
+      ],
       "serviceTags": [
         "Demolition"
       ],
@@ -1467,8 +1484,14 @@
         {
           "id": "meetings",
           "title": "Pre-bid meetings and site visits",
-          "state": "needs-review",
-          "evidence": []
+          "state": "evidence-found",
+          "evidence": [
+            {
+              "text": "Pre Bid AA-Demo Walk-through Sheet IFB-26-27-028 IFB-26-27-028-AA-Demolition 7-Properties Walk-Thru Tuesday December 15,2026 at 9:00AM Last Day for Questions Monday December 21,2026, by 5:00PM Bid Opens Tuesday December 29,2026 at 11:00AM",
+              "url": "https://www.danville-va.gov/bids.aspx?bidID=4274",
+              "origin": "listing"
+            }
+          ]
         },
         {
           "id": "submission",
@@ -1973,6 +1996,96 @@
       "requiredBusinessCertifications": []
     },
     {
+      "id": "dc-ocp-Doc859333",
+      "title": "FY27 OCTO Digital Document Accessibility Remediation Services",
+      "agency": "Chief Technology Officer (OCTO)",
+      "jurisdiction": "DC",
+      "locality": "Washington, DC",
+      "category": "Cleanup",
+      "status": "open-solicitation",
+      "amount": null,
+      "deadline": "2026-12-21T14:00:00-05:00",
+      "announcedAt": "2026-12-15",
+      "sourceId": "dc-ocp",
+      "sourceName": "D.C. OCP public solicitations",
+      "sourceUrl": "https://contracts.ocp.dc.gov/solicitations/details?id=Doc859333",
+      "summary": "District procurement notice: FY27 OCTO Digital Document Accessibility Remediation Services. Market: Open. Review official procurement documents, registration, eligibility and amendments.",
+      "nextStep": "Confirm scope, mandatory meetings, market restrictions and amendments with the contracting office before bidding.",
+      "verifiedAt": "2026-12-16T06:35:20Z",
+      "verification": "verified",
+      "noticeType": "District procurement notice",
+      "statusNote": "Official portal status and closing date checked. Dates are interpreted in America/New_York; review amendments before responding.",
+      "contactText": "Heather Reynolds / heather.reynolds2@dc.gov",
+      "solicitationNumber": "Doc859333",
+      "officialDescription": "FY27 OCTO Digital Document Accessibility Remediation Services",
+      "documents": [],
+      "amendmentNotes": [],
+      "requirementNotes": [
+        "Official market designation: Open. Review the portal for eligibility conditions."
+      ],
+      "prebidAttendance": "not-stated",
+      "documentReview": "0 of 0 linked documents have text excerpts from selected PDFs. Scans, oversized files and unselected attachments still require manual review. Official documents control.",
+      "evidenceFingerprint": "3a773fd865da8757dbdbd06962d3f207e6bd073f5a956095b0de1a39a4736f69",
+      "documentAnalysis": [],
+      "documentCoverage": {
+        "linked": 0,
+        "selected": 0,
+        "extracted": 0,
+        "maximumPagesPerPDF": 80,
+        "checkedAt": "2026-12-16T06:35:20Z"
+      },
+      "documentChanges": [],
+      "changeHistory": [],
+      "serviceTags": [
+        "Cleanup"
+      ],
+      "serviceEvidence": {
+        "Cleanup": {
+          "field": "title",
+          "phrase": "Remediation"
+        }
+      },
+      "qualificationChecklist": [
+        {
+          "id": "scope",
+          "title": "Scope and deliverables",
+          "state": "needs-review",
+          "evidence": []
+        },
+        {
+          "id": "eligibility",
+          "title": "Licenses and eligibility",
+          "state": "needs-review",
+          "evidence": []
+        },
+        {
+          "id": "bonds",
+          "title": "Bonding and insurance",
+          "state": "needs-review",
+          "evidence": []
+        },
+        {
+          "id": "meetings",
+          "title": "Pre-bid meetings and site visits",
+          "state": "needs-review",
+          "evidence": []
+        },
+        {
+          "id": "submission",
+          "title": "Submission instructions",
+          "state": "needs-review",
+          "evidence": []
+        },
+        {
+          "id": "amendments",
+          "title": "Amendments and deadline changes",
+          "state": "needs-review",
+          "evidence": []
+        }
+      ],
+      "requiredBusinessCertifications": []
+    },
+    {
       "id": "epa-2026-annapolis-dpw-cleanup",
       "title": "Resilience Authority of Annapolis and Anne Arundel County — cleanup",
       "agency": "Resilience Authority of Annapolis and Anne Arundel County",
@@ -1988,7 +2101,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Cleanup selection for the City of Annapolis Department of Public Works site.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Resilience Authority of Annapolis and Anne Arundel County",
@@ -2097,7 +2210,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Danville",
@@ -2208,7 +2321,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Regional brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Virginia’s Gateway Region, Inc.",
@@ -2315,7 +2428,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Cleanup selection for the former Leas & McVitty/New River Tannery.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Giles County",
@@ -2416,7 +2529,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Multipurpose brownfields selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Martinsville",
@@ -2531,7 +2644,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Regional brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Mount Rogers Planning District Commission",
@@ -2638,7 +2751,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Cleanup selection for the former Pamunkey Community Dump.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Pamunkey Indian Tribe",
@@ -2739,7 +2852,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Pittsylvania County",
@@ -2846,7 +2959,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "State brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Virginia Department of Environmental Quality",
@@ -2953,7 +3066,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Regional brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Tri-County Council for Western Maryland",
@@ -3367,7 +3480,7 @@
       "procurementUrl": "https://harfordcountymd.bonfirehub.com/opportunities/267016",
       "summary": " The work consists of the demolition of existing storm drain infrastructure and dilapidated shoreline structures; construction of 106 linear feet (LF) of stone revetment; full-depth...",
       "nextStep": "Open the county-linked Bonfire notice and review full scope, amendments, eligibility and mandatory meetings before bidding.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "verificationScope": "official-government-listing",
       "noticeType": "County procurement listing",
@@ -4115,7 +4228,7 @@
       "sourceUrl": "https://data.montgomerycountymd.gov/Government/Solicitations/eeq6-nnwe#1197679",
       "summary": "Official county active-solicitation feed: HVAC Water Treatment Services. The feed supplies a closing date but does not establish the closing time.",
       "nextStep": "Search the solicitation number on the county procurement portal and confirm closing time, amendments and eligibility.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "solicitationNumber": "1197679",
       "statusNote": "Active source label only; no timezone-aware deadline is confirmed. Not counted as a verified open bid.",
@@ -4194,7 +4307,7 @@
       "sourceUrl": "https://www.salemva.gov/bids.aspx?bidID=95",
       "summary": "Local procurement notice. CITY OF SALEM, VIRGINIA CITY OF SALEM — PURCHASING DEPARTMENT 114 N. Broad Street Salem, Virginia 24153 CITY HALL FIRE ESCAPE LEAD PAINT REMOVAL AND PAINTING LEGAL NOTICE / INVITATION TO BID General Notice City of Salem (Owner) is requesting Bids for the following: City Hall Fire Escape Lead Paint Removal and Painting (ITB #2027-020). Sealed Bids for this Invitation to Bid will be received at the Salem Purchasing Department located at 114 N. Broad Street, Salem, VA 24153, until Thursday, Novembe",
       "nextStep": "Review the official scope, eligibility, site visits, attachments and amendments before deciding whether to bid.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "statusNote": "Review all official documents and amendments before responding.",
       "noticeType": "Local procurement notice",
@@ -4563,7 +4676,7 @@
       "sourceUrl": "https://www.salemva.gov/bids.aspx?bidID=98",
       "summary": "Local procurement notice. CITY OF SALEM, VIRGINIA CITY OF SALEM — PURCHASING DEPARTMENT 114 N. Broad Street Salem, Virginia 24153 POMEROY ROAD SANITARY SEWER IMPROVEMENTS LEGAL NOTICE / INVITATION TO BID General Notice City of Salem (Owner) is requesting Bids for the following: Pomeroy Road Sanitary Sewer Improvements (ITB #2027-027). Sealed Bids for this Invitation to Bid will be received at the Salem Purchasing Department located at 114 N. Broad Street, Salem, VA 24153, until Thursday, January 7, 2027, at 3:00 P.M. loc",
       "nextStep": "Review the official scope, eligibility, site visits, attachments and amendments before deciding whether to bid.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "statusNote": "Review all official documents and amendments before responding.",
       "noticeType": "Local procurement notice",
@@ -4610,7 +4723,7 @@
         {
           "url": "https://www.salemva.gov/DocumentCenter/View/12931",
           "title": "ITB 2027-027-Pomeroy Road Project Manual",
-          "checkedAt": "2026-12-15T12:42:17Z",
+          "checkedAt": "2026-12-16T06:35:20Z",
           "status": "extracted",
           "analysisVersion": 3,
           "sha256": "588f9a1a59d06c53df6bc90fd69acae39263afb7cb46d9dce00675409414c939",
@@ -4725,7 +4838,7 @@
         "selected": 1,
         "extracted": 1,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-15T12:42:17Z"
+        "checkedAt": "2026-12-16T06:35:20Z"
       },
       "documentChanges": [],
       "changeHistory": [],
@@ -5139,15 +5252,7 @@
         }
       ],
       "requiredBusinessCertifications": [],
-      "alsoListedBy": [
-        {
-          "id": "sam-b88a1538330e4410b563084bb90970f4",
-          "name": "SAM.gov",
-          "url": "https://sam.gov/opp/b88a1538330e4410b563084bb90970f4/view",
-          "deadline": "2026-12-16T14:00:00-05:00",
-          "status": "unconfirmed"
-        }
-      ]
+      "duplicateOf": "sam-ea6bb70c20784a8792bed496899b7629"
     },
     {
       "id": "sam-6c3b43d9ceac410fa49f64f6e6134136",
@@ -5165,7 +5270,7 @@
       "sourceUrl": "https://sam.gov/opp/6c3b43d9ceac410fa49f64f6e6134136/view",
       "summary": "Federal environmental notice. Review the official scope, amendments, eligibility and attachments.",
       "nextStep": "Confirm all dates, requirements and current notice status on SAM.gov before acting.",
-      "verifiedAt": "2026-12-14T15:42:22Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "noticeType": "Solicitation",
       "naicsCode": "541620",
@@ -5177,7 +5282,7 @@
         "selected": 0,
         "extracted": 0,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-15T12:42:17Z"
+        "checkedAt": "2026-12-16T06:35:20Z"
       },
       "documentReview": "0 of 0 linked documents have text excerpts from selected PDFs. Scans, oversized files and unselected attachments still require manual review. Official documents control.",
       "documentChanges": [],
@@ -5254,7 +5359,7 @@
       "sourceUrl": "https://sam.gov/opp/742095496fef45358c7b232ca4ec0637/view",
       "summary": "Federal environmental notice. Review the official scope, amendments, eligibility and attachments.",
       "nextStep": "Confirm all dates, requirements and current notice status on SAM.gov before acting.",
-      "verifiedAt": "2026-12-14T15:42:22Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "noticeType": "Solicitation",
       "naicsCode": "562910",
@@ -5266,7 +5371,7 @@
         "selected": 0,
         "extracted": 0,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-15T12:42:17Z"
+        "checkedAt": "2026-12-16T06:35:20Z"
       },
       "documentReview": "0 of 0 linked documents have text excerpts from selected PDFs. Scans, oversized files and unselected attachments still require manual review. Official documents control.",
       "documentChanges": [],
@@ -5282,6 +5387,22 @@
           "phrase": "562910"
         }
       },
+      "alsoListedBy": [
+        {
+          "id": "sam-1b02ccdcd2274896b10fe4d01eaceff7",
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/1b02ccdcd2274896b10fe4d01eaceff7/view",
+          "deadline": "2026-12-23T12:00:00-05:00",
+          "status": "unconfirmed"
+        },
+        {
+          "id": "sam-fafde04d2a5e4f18906812e2414ecd48",
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/fafde04d2a5e4f18906812e2414ecd48/view",
+          "deadline": "2026-12-23T12:00:00-05:00",
+          "status": "unconfirmed"
+        }
+      ],
       "qualificationChecklist": [
         {
           "id": "scope",
@@ -5320,23 +5441,7 @@
           "evidence": []
         }
       ],
-      "requiredBusinessCertifications": [],
-      "alsoListedBy": [
-        {
-          "id": "sam-1b02ccdcd2274896b10fe4d01eaceff7",
-          "name": "SAM.gov",
-          "url": "https://sam.gov/opp/1b02ccdcd2274896b10fe4d01eaceff7/view",
-          "deadline": "2026-12-23T12:00:00-05:00",
-          "status": "unconfirmed"
-        },
-        {
-          "id": "sam-fafde04d2a5e4f18906812e2414ecd48",
-          "name": "SAM.gov",
-          "url": "https://sam.gov/opp/fafde04d2a5e4f18906812e2414ecd48/view",
-          "deadline": "2026-12-23T12:00:00-05:00",
-          "status": "unconfirmed"
-        }
-      ]
+      "requiredBusinessCertifications": []
     },
     {
       "id": "sam-95182c8575e849afbb5c5375383bf49b",
@@ -5441,7 +5546,7 @@
       "sourceUrl": "https://sam.gov/opp/b75b0ab666514316881fade619d94b69/view",
       "summary": "Federal environmental notice. Review the official scope, amendments, eligibility and attachments.",
       "nextStep": "Confirm all dates, requirements and current notice status on SAM.gov before acting.",
-      "verifiedAt": "2026-12-14T15:42:22Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "noticeType": "Combined Synopsis/Solicitation",
       "naicsCode": "562910",
@@ -5453,7 +5558,7 @@
         "selected": 0,
         "extracted": 0,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-15T12:42:17Z"
+        "checkedAt": "2026-12-16T06:35:20Z"
       },
       "documentReview": "0 of 0 linked documents have text excerpts from selected PDFs. Scans, oversized files and unselected attachments still require manual review. Official documents control.",
       "documentChanges": [],
@@ -5609,7 +5714,112 @@
         }
       ],
       "requiredBusinessCertifications": [],
-      "duplicateOf": "sam-569ca8b8680c47dfa5281f2fa2e19079"
+      "duplicateOf": "sam-ea6bb70c20784a8792bed496899b7629"
+    },
+    {
+      "id": "sam-ea6bb70c20784a8792bed496899b7629",
+      "title": "Asbestos Abatement Services and Lead Dust Cleaning & Remediation",
+      "agency": "TREASURY, DEPARTMENT OF THE.BUREAU OF ENGRAVING AND PRINTING.OFFICE OF THE CHIEF PROCUREMENT OFFICER",
+      "jurisdiction": "DC",
+      "locality": "DC",
+      "category": "Federal contracting",
+      "status": "open-solicitation",
+      "amount": null,
+      "deadline": "2027-01-04T14:00:00-05:00",
+      "announcedAt": "2026-12-15",
+      "sourceId": "sam",
+      "sourceName": "SAM.gov",
+      "sourceUrl": "https://sam.gov/opp/ea6bb70c20784a8792bed496899b7629/view",
+      "summary": "Federal environmental notice. Review the official scope, amendments, eligibility and attachments.",
+      "nextStep": "Confirm all dates, requirements and current notice status on SAM.gov before acting.",
+      "verifiedAt": "2026-12-16T06:35:20Z",
+      "verification": "verified",
+      "noticeType": "Combined Synopsis/Solicitation",
+      "naicsCode": "562910",
+      "solicitationNumber": "2031ZA27Q00014",
+      "statusNote": null,
+      "documentAnalysis": [],
+      "documentCoverage": {
+        "linked": 0,
+        "selected": 0,
+        "extracted": 0,
+        "maximumPagesPerPDF": 80,
+        "checkedAt": "2026-12-16T06:35:20Z"
+      },
+      "documentReview": "0 of 0 linked documents have text excerpts from selected PDFs. Scans, oversized files and unselected attachments still require manual review. Official documents control.",
+      "documentChanges": [],
+      "changeHistory": [],
+      "evidenceFingerprint": "ee48fa5f424883b21bf7451ff67391648d76bbf9ef42ccf243684974e51966e4",
+      "serviceTags": [
+        "Federal contracting",
+        "Abatement",
+        "Cleanup"
+      ],
+      "serviceEvidence": {
+        "Abatement": {
+          "field": "title",
+          "phrase": "Asbestos"
+        },
+        "Cleanup": {
+          "field": "naicsCode",
+          "phrase": "562910"
+        }
+      },
+      "alsoListedBy": [
+        {
+          "id": "sam-569ca8b8680c47dfa5281f2fa2e19079",
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/569ca8b8680c47dfa5281f2fa2e19079/view",
+          "deadline": "2026-01-04T14:00:00-05:00",
+          "status": "unconfirmed"
+        },
+        {
+          "id": "sam-b88a1538330e4410b563084bb90970f4",
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/b88a1538330e4410b563084bb90970f4/view",
+          "deadline": "2026-12-16T14:00:00-05:00",
+          "status": "unconfirmed"
+        }
+      ],
+      "qualificationChecklist": [
+        {
+          "id": "scope",
+          "title": "Scope and deliverables",
+          "state": "needs-review",
+          "evidence": []
+        },
+        {
+          "id": "eligibility",
+          "title": "Licenses and eligibility",
+          "state": "needs-review",
+          "evidence": []
+        },
+        {
+          "id": "bonds",
+          "title": "Bonding and insurance",
+          "state": "needs-review",
+          "evidence": []
+        },
+        {
+          "id": "meetings",
+          "title": "Pre-bid meetings and site visits",
+          "state": "needs-review",
+          "evidence": []
+        },
+        {
+          "id": "submission",
+          "title": "Submission instructions",
+          "state": "needs-review",
+          "evidence": []
+        },
+        {
+          "id": "amendments",
+          "title": "Amendments and deadline changes",
+          "state": "needs-review",
+          "evidence": []
+        }
+      ],
+      "requiredBusinessCertifications": []
     },
     {
       "id": "sam-fafde04d2a5e4f18906812e2414ecd48",
@@ -6415,7 +6625,7 @@
       "sourceUrl": "https://uosa.org/current-solicitations/#27-09",
       "summary": "Wastewater authority public procurement listing: Yorkshire Park Interceptor upgrade. Review the source-listed solicitation and all addenda.",
       "nextStep": "Confirm current status and documents on the authority page and eVA before bidding.",
-      "verifiedAt": "2026-12-15T12:42:17Z",
+      "verifiedAt": "2026-12-16T06:35:20Z",
       "verification": "verified",
       "solicitationNumber": "27-09",
       "prebidMeeting": "12/16/2026 10:00 AM",
@@ -6494,7 +6704,7 @@
     }
   ],
   "coverage": {
-    "DC": 6,
+    "DC": 8,
     "MD": 14,
     "VA": 26
   },
@@ -6505,13 +6715,35 @@
     "Federal solicitation discovery requires a free SAM.gov API key."
   ],
   "operations": {
-    "generatedAt": "2026-12-15T12:42:17Z",
+    "generatedAt": "2026-12-16T06:35:20Z",
     "comparison": {
-      "comparedTo": "2026-12-14T15:42:22Z",
+      "comparedTo": "2026-12-15T12:42:17Z",
       "newIds": [
-        "harford-listing-267016"
+        "dc-ocp-Doc859333",
+        "sam-ea6bb70c20784a8792bed496899b7629"
       ],
-      "changed": [],
+      "changed": [
+        {
+          "id": "danville-bids-4274",
+          "fields": [
+            "summary",
+            "documents",
+            "evidenceFingerprint"
+          ]
+        },
+        {
+          "id": "sam-569ca8b8680c47dfa5281f2fa2e19079",
+          "fields": [
+            "duplicateOf"
+          ]
+        },
+        {
+          "id": "sam-b88a1538330e4410b563084bb90970f4",
+          "fields": [
+            "duplicateOf"
+          ]
+        }
+      ],
       "removedIds": []
     },
     "procurementSources": [
@@ -6523,14 +6755,14 @@
         "locality": "Annapolis",
         "mode": "civic",
         "note": "Hourly public-listing scan; relevant detail pages are checked before importing notices.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 2,
         "matchingCount": 0,
         "listingHash": "3113fd01efe894223f385289e4a65f2833ae3758c95a0b053317cebd9d2920ec",
         "checkedEmpty": false,
-        "collectionDurationMs": 566,
+        "collectionDurationMs": 773,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -6542,14 +6774,14 @@
         "locality": "Danville",
         "mode": "civic",
         "note": "Hourly public-listing scan; responder lists, bid tabs and conflicting statuses are not treated as open bids.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
-        "listingCount": 13,
+        "lastSuccess": "2026-12-16T06:35:20Z",
+        "listingCount": 12,
         "matchingCount": 2,
-        "listingHash": "f14894cc346fe3916f26e4be3dcccfbc1eae20e5728510d8b1d35bbe153b6c77",
+        "listingHash": "3de506af0014e9a7d98c52286971caf5e59eef225d772a40b493a328f4511d7a",
         "checkedEmpty": false,
-        "collectionDurationMs": 2299,
+        "collectionDurationMs": 2796,
         "consecutiveFailures": 0,
         "listingChanged": true
       },
@@ -6601,14 +6833,14 @@
         "locality": "Washington, DC",
         "mode": "dc-api",
         "note": "Public portal search and environmental notice details checked hourly. Coverage is limited to notices returned by OCP; independent agencies may publish elsewhere.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 21,
-        "matchingCount": 0,
-        "listingHash": "63154864717d2282125becf27eda0d5ac92d9a9c3d905951ad8d53d79aeb20d7",
+        "matchingCount": 1,
+        "listingHash": "436b0d88db866caaa947a4ce830365fcfe19ed41d2c152a551ccffbd5478fde9",
         "checkedEmpty": false,
-        "collectionDurationMs": 257,
+        "collectionDurationMs": 854,
         "consecutiveFailures": 0,
         "listingChanged": true
       },
@@ -6620,14 +6852,14 @@
         "locality": "Warrenton",
         "mode": "civic",
         "note": "Hourly public-listing scan; no relevant invitations are inferred from an empty board.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 0,
         "matchingCount": 0,
         "listingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "checkedEmpty": true,
-        "collectionDurationMs": 574,
+        "collectionDurationMs": 541,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -6639,14 +6871,14 @@
         "locality": "Frederick County",
         "mode": "civic",
         "note": "Checks this public board only. County links to other procurement platforms are not included.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 0,
         "matchingCount": 0,
         "listingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "checkedEmpty": true,
-        "collectionDurationMs": 1009,
+        "collectionDurationMs": 699,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -6658,14 +6890,14 @@
         "locality": "Lynchburg",
         "mode": "civic",
         "note": "Hourly public-listing scan; relevant notices and amendments require official review.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 9,
         "matchingCount": 0,
         "listingHash": "e105fd83b222f17e9d92f634af3e32f3805c95737fa32968c31a5633501efd80",
         "checkedEmpty": false,
-        "collectionDurationMs": 368,
+        "collectionDurationMs": 479,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -6677,14 +6909,14 @@
         "locality": "Franklin County",
         "mode": "civic",
         "note": "Hourly public-listing scan; unrelated notices are excluded.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 0,
         "matchingCount": 0,
         "listingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "checkedEmpty": true,
-        "collectionDurationMs": 995,
+        "collectionDurationMs": 590,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -6696,16 +6928,16 @@
         "locality": "Harford County",
         "mode": "harford-listing",
         "note": "Checks the official county open-opportunity listing and its stated closing times. Full Bonfire documents and amendments require bidder review.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 4,
         "matchingCount": 1,
         "listingHash": "ac584008ca68ff698708b5cc2ab1400910729c38c7be4abba4414a57f6a8464f",
         "checkedEmpty": false,
-        "collectionDurationMs": 1162,
+        "collectionDurationMs": 1084,
         "consecutiveFailures": 0,
-        "listingChanged": true
+        "listingChanged": false
       },
       {
         "id": "caroline-bids",
@@ -6716,14 +6948,14 @@
         "agency": "Caroline County Government",
         "mode": "civic",
         "note": "Checks relevant notices on this county board; not statewide coverage.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 3,
         "matchingCount": 2,
         "listingHash": "0a8e31b7981d5d7bd410c4b15ed5d4c40e699c8d67ed5ce9c67964e959c97753",
         "checkedEmpty": false,
-        "collectionDurationMs": 2018,
+        "collectionDurationMs": 2045,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -6735,12 +6967,12 @@
         "locality": "Fredericksburg",
         "mode": "civic",
         "note": "Checks relevant notices on the public city board; unrelated notices are excluded.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "degraded",
         "lastSuccess": "2026-10-25T04:15:29Z",
         "error": "source HTTP failure 403",
         "consecutiveFailures": 20,
-        "nextRetryAt": "2026-12-15T18:42:17Z"
+        "nextRetryAt": "2026-12-16T12:35:20Z"
       },
       {
         "id": "loudoun-bids",
@@ -6751,16 +6983,16 @@
         "agency": "Loudoun County Government",
         "mode": "civic",
         "note": "Hourly public board scan, including source-stated amendments and document references. Full attachments require bidder review.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
-        "listingCount": 15,
+        "lastSuccess": "2026-12-16T06:35:20Z",
+        "listingCount": 14,
         "matchingCount": 0,
-        "listingHash": "0ae3eefaaa6221c22f80ad3799cae3f3ab14f9e6e16c0042cbdc1846a4f880ef",
+        "listingHash": "45c37c254d00c412eb2bb686904556b620dd0a145472a974ed320094d85fae6c",
         "checkedEmpty": false,
-        "collectionDurationMs": 545,
+        "collectionDurationMs": 837,
         "consecutiveFailures": 0,
-        "listingChanged": false
+        "listingChanged": true
       },
       {
         "id": "wicomico-bids",
@@ -6771,14 +7003,14 @@
         "agency": "Wicomico County Government",
         "mode": "civic",
         "note": "Hourly scan of this board. An empty board does not establish that no county opportunities exist on other platforms.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 0,
         "matchingCount": 0,
         "listingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "checkedEmpty": true,
-        "collectionDurationMs": 612,
+        "collectionDurationMs": 862,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -6791,12 +7023,12 @@
         "agency": "City of Hampton",
         "mode": "civic",
         "note": "Hourly scan of environmental titles on this board. Other purchasing platforms and unrelated construction are outside coverage.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "degraded",
         "lastSuccess": "2026-10-25T04:15:29Z",
         "error": "source HTTP failure 403",
         "consecutiveFailures": 20,
-        "nextRetryAt": "2026-12-15T18:42:17Z"
+        "nextRetryAt": "2026-12-16T12:35:20Z"
       },
       {
         "id": "epa-discovery",
@@ -6806,9 +7038,9 @@
         "mode": "epa-discovery",
         "intervalHours": 24,
         "note": "Daily discovery from the current-year national selection table linked by EPA. Funding selections remain early signals; no open bidding opportunity is inferred.",
-        "lastChecked": "2026-12-14T15:42:22Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-14T15:42:22Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 10,
         "matchingCount": 10,
         "listingHash": "0470bcdff9976a7e3a57e1555eabe9f43f17ff2173ada2963b7e7f4e814113b0",
@@ -6816,10 +7048,9 @@
         "selectionDocuments": [
           "https://www.epa.gov/system/files/documents/2026-06/fy26-mac-rlf-supp-funding-selections.pdf"
         ],
-        "collectionDurationMs": 2867,
+        "collectionDurationMs": 2021,
         "consecutiveFailures": 0,
-        "listingChanged": false,
-        "scheduledReuse": true
+        "listingChanged": false
       },
       {
         "id": "montgomery-open-data",
@@ -6829,14 +7060,14 @@
         "locality": "Montgomery County",
         "mode": "montgomery-open-data",
         "note": "Hourly read of the official active-solicitation open-data API. Date-only closing fields never establish verified open-bid status.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 24,
         "matchingCount": 1,
-        "listingHash": "c37188a7e4acf2d1292b9ddce95311abf232d1446155f692401f8098ffde9f4a",
+        "listingHash": "e27e3ad80fe130c1d8e9e5b27523f238c342c2cb5ed535a744e59e4fbd241961",
         "checkedEmpty": false,
-        "collectionDurationMs": 464,
+        "collectionDurationMs": 502,
         "consecutiveFailures": 0,
         "listingChanged": true
       },
@@ -6848,14 +7079,14 @@
         "locality": "Northern Virginia",
         "mode": "uosa-table",
         "note": "Hourly public authority mirror of its eVA solicitations. Only the current table is scanned; expired dates remain closed.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 2,
         "matchingCount": 1,
         "listingHash": "c0c4c0df1c5da33ea5164972643d2457e67787f146cfe294d3916e91997f5929",
         "checkedEmpty": false,
-        "collectionDurationMs": 438,
+        "collectionDurationMs": 574,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -6868,14 +7099,14 @@
         "agency": "City of Salem",
         "mode": "civic",
         "note": "Hourly official bid-board scan, with explicit receipt deadlines from source prose when the summary closing field is generic.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 6,
         "matchingCount": 2,
         "listingHash": "892737304c6e849268b8d37e180173736852e63b337253f33e557b9d72c87959",
         "checkedEmpty": false,
-        "collectionDurationMs": 1250,
+        "collectionDurationMs": 1527,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -6888,16 +7119,16 @@
         "agency": "Town of La Plata",
         "mode": "civic",
         "note": "Hourly town-owned listing scan; this does not replace eMMA coverage.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
-        "listingCount": 1,
+        "lastSuccess": "2026-12-16T06:35:20Z",
+        "listingCount": 0,
         "matchingCount": 0,
-        "listingHash": "35f0cea82aa4d2fb44c04fe184c066d66dbe2ad2a5315f9c31fdfe548b55e0d8",
-        "checkedEmpty": false,
-        "collectionDurationMs": 455,
+        "listingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
+        "checkedEmpty": true,
+        "collectionDurationMs": 579,
         "consecutiveFailures": 0,
-        "listingChanged": false
+        "listingChanged": true
       },
       {
         "id": "qac-bids",
@@ -6908,14 +7139,14 @@
         "agency": "Queen Anne’s County Government",
         "mode": "civic",
         "note": "Hourly official county listing scan; only relevant environmental titles are followed.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 0,
         "matchingCount": 0,
         "listingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
         "checkedEmpty": true,
-        "collectionDurationMs": 1014,
+        "collectionDurationMs": 688,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -6928,14 +7159,14 @@
         "agency": "City of Suffolk",
         "mode": "civic",
         "note": "Hourly public city board scan; absence of matching notices is not comprehensive city procurement coverage.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
-        "listingCount": 3,
+        "lastSuccess": "2026-12-16T06:35:20Z",
+        "listingCount": 2,
         "matchingCount": 0,
-        "listingHash": "63f78d849f1e84cf7041a0f196583b7761fab808a7aa8c3b551e72618543fdc7",
+        "listingHash": "afa25b0c2d34c0b606202e1f076743baf9a59bb095ead006056bea762fcf7b90",
         "checkedEmpty": false,
-        "collectionDurationMs": 550,
+        "collectionDurationMs": 723,
         "consecutiveFailures": 0,
         "listingChanged": true
       },
@@ -6948,14 +7179,14 @@
         "agency": "City of Falls Church",
         "mode": "civic",
         "note": "Hourly city-owned board scan; environmental titles are followed to official detail pages. No matching notice was present during the initial check. This is partial city coverage, not an eVA replacement.",
-        "lastChecked": "2026-12-15T12:42:17Z",
+        "lastChecked": "2026-12-16T06:35:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-15T12:42:17Z",
+        "lastSuccess": "2026-12-16T06:35:20Z",
         "listingCount": 1,
         "matchingCount": 0,
         "listingHash": "df14c7b4478bbdeb67eaeacd2ff66ee4a2da41225b1ffe922ee8ef5aeedf1f9d",
         "checkedEmpty": false,
-        "collectionDurationMs": 1086,
+        "collectionDurationMs": 929,
         "consecutiveFailures": 0,
         "listingChanged": false
       }
@@ -7006,8 +7237,9 @@
         "conflict": false
       },
       {
-        "canonicalId": "sam-569ca8b8680c47dfa5281f2fa2e19079",
+        "canonicalId": "sam-ea6bb70c20784a8792bed496899b7629",
         "recordIds": [
+          "sam-ea6bb70c20784a8792bed496899b7629",
           "sam-569ca8b8680c47dfa5281f2fa2e19079",
           "sam-b88a1538330e4410b563084bb90970f4"
         ],
