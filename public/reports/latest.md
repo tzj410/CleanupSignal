@@ -1,6 +1,6 @@
 # CleanupSignal — environmental project brief
 
-Generated: 2026-12-20T06:24:56Z
+Generated: 2026-12-20T13:25:08Z
 
 Funding signals are announced grant selections, not executed awards, open bids or available contractor funds. Check official notices before acting.
 
@@ -8,40 +8,40 @@ Coverage: Maryland, Virginia and DC. DC may have no verified records.
 
 ## Source health
 
-- EPA FY2026 Maryland selections: verified; checked 2026-12-20T06:24:56Z
-- EPA FY2026 Virginia selections: verified; checked 2026-12-20T06:24:56Z
+- EPA FY2026 Maryland selections: verified; checked 2026-12-20T13:25:08Z
+- EPA FY2026 Virginia selections: verified; checked 2026-12-20T13:25:08Z
 - SAM.gov opportunities API: verified; checked 2026-12-19T17:39:32Z
 
 ## Latest refresh
 
-Compared with: 2026-12-20T01:00:24Z
-0 new records; 4 materially changed records.
+Compared with: 2026-12-20T06:24:56Z
+0 new records; 0 materially changed records.
 No new records discovered in this refresh.
 
-- Annapolis public bid board: checked; last attempt 2026-12-20T06:24:56Z
-- Danville public bid board: degraded; last attempt 2026-12-20T06:24:56Z
+- Annapolis public bid board: checked; last attempt 2026-12-20T13:25:08Z
+- Danville public bid board: degraded; last attempt 2026-12-20T13:25:08Z
 - Maryland eMMA: manual; last attempt manual reference only
 - Virginia eVA: manual; last attempt manual reference only
 - Anne Arundel County / Harbor: manual; last attempt manual reference only
-- D.C. OCP public solicitations: checked; last attempt 2026-12-20T06:24:56Z
-- Warrenton public bid board: checked; last attempt 2026-12-20T06:24:56Z
-- Frederick County public bid board: checked; last attempt 2026-12-20T06:24:56Z
-- Lynchburg public bid board: degraded; last attempt 2026-12-20T06:24:56Z
-- Franklin County public bid board: checked; last attempt 2026-12-20T06:24:56Z
-- Harford County official open opportunities: degraded; last attempt 2026-12-20T06:24:56Z
-- Caroline County public bid board: checked; last attempt 2026-12-20T06:24:56Z
-- Fredericksburg public bid board: degraded; last attempt 2026-12-20T06:24:56Z
-- Loudoun County public bid board: checked; last attempt 2026-12-20T06:24:56Z
-- Wicomico County public bid board: checked; last attempt 2026-12-20T06:24:56Z
-- Hampton public bid board: degraded; last attempt 2026-12-20T06:24:56Z
+- D.C. OCP public solicitations: checked; last attempt 2026-12-20T13:25:08Z
+- Warrenton public bid board: checked; last attempt 2026-12-20T13:25:08Z
+- Frederick County public bid board: checked; last attempt 2026-12-20T13:25:08Z
+- Lynchburg public bid board: degraded; last attempt 2026-12-20T13:25:08Z
+- Franklin County public bid board: checked; last attempt 2026-12-20T13:25:08Z
+- Harford County official open opportunities: degraded; last attempt 2026-12-20T13:25:08Z
+- Caroline County public bid board: checked; last attempt 2026-12-20T13:25:08Z
+- Fredericksburg public bid board: degraded; last attempt 2026-12-20T13:25:08Z
+- Loudoun County public bid board: checked; last attempt 2026-12-20T13:25:08Z
+- Wicomico County public bid board: checked; last attempt 2026-12-20T13:25:08Z
+- Hampton public bid board: degraded; last attempt 2026-12-20T13:25:08Z
 - EPA national Brownfields selection discovery: checked; last attempt 2026-12-19T17:39:32Z
-- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-20T06:24:56Z
-- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-20T06:24:56Z
-- Salem public bid board: degraded; last attempt 2026-12-20T06:24:56Z
-- Town of La Plata public bid board: checked; last attempt 2026-12-20T06:24:56Z
-- Queen Anne’s County public bid board: checked; last attempt 2026-12-20T06:24:56Z
-- Suffolk public bid board: checked; last attempt 2026-12-20T06:24:56Z
-- Falls Church public bid board: degraded; last attempt 2026-12-20T06:24:56Z
+- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-20T13:25:08Z
+- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-20T13:25:08Z
+- Salem public bid board: degraded; last attempt 2026-12-20T13:25:08Z
+- Town of La Plata public bid board: checked; last attempt 2026-12-20T13:25:08Z
+- Queen Anne’s County public bid board: checked; last attempt 2026-12-20T13:25:08Z
+- Suffolk public bid board: checked; last attempt 2026-12-20T13:25:08Z
+- Falls Church public bid board: degraded; last attempt 2026-12-20T13:25:08Z
 Attention: danville-bids: Unrecognized bid detail layout
 Attention: lynchburg-bids: Listing layout not recognized; zero results cannot be confirmed
 Attention: harford-listing: Harford listing layout changed; empty results are not confirmed
