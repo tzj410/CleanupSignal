@@ -1,6 +1,6 @@
 # CleanupSignal — environmental project brief
 
-Generated: 2026-12-22T16:50:39Z
+Generated: 2026-12-22T22:00:28Z
 
 Funding signals are announced grant selections, not executed awards, open bids or available contractor funds. Check official notices before acting.
 
@@ -8,39 +8,39 @@ Coverage: Maryland, Virginia and DC. DC may have no verified records.
 
 ## Source health
 
-- EPA FY2026 Maryland selections: verified; checked 2026-12-22T16:50:39Z
-- EPA FY2026 Virginia selections: verified; checked 2026-12-22T16:50:39Z
-- SAM.gov opportunities API: verified; checked 2026-12-21T19:01:31Z
+- EPA FY2026 Maryland selections: verified; checked 2026-12-22T22:00:28Z
+- EPA FY2026 Virginia selections: verified; checked 2026-12-22T22:00:28Z
+- SAM.gov opportunities API: verified; checked 2026-12-22T22:00:28Z
 
 ## Latest refresh
 
-Compared with: 2026-12-22T08:58:25Z
+Compared with: 2026-12-22T16:50:39Z
 0 new records; 0 materially changed records.
 No new records discovered in this refresh.
 
-- Annapolis public bid board: checked; last attempt 2026-12-22T16:50:39Z
+- Annapolis public bid board: checked; last attempt 2026-12-22T22:00:28Z
 - Danville public bid board: degraded; last attempt 2026-12-22T16:50:39Z
 - Maryland eMMA: manual; last attempt manual reference only
 - Virginia eVA: manual; last attempt manual reference only
 - Anne Arundel County / Harbor: manual; last attempt manual reference only
-- D.C. OCP public solicitations: checked; last attempt 2026-12-22T16:50:39Z
-- Warrenton public bid board: checked; last attempt 2026-12-22T16:50:39Z
-- Frederick County public bid board: checked; last attempt 2026-12-22T16:50:39Z
+- D.C. OCP public solicitations: checked; last attempt 2026-12-22T22:00:28Z
+- Warrenton public bid board: checked; last attempt 2026-12-22T22:00:28Z
+- Frederick County public bid board: checked; last attempt 2026-12-22T22:00:28Z
 - Lynchburg public bid board: degraded; last attempt 2026-12-22T16:50:39Z
-- Franklin County public bid board: checked; last attempt 2026-12-22T16:50:39Z
+- Franklin County public bid board: checked; last attempt 2026-12-22T22:00:28Z
 - Harford County official open opportunities: degraded; last attempt 2026-12-22T16:50:39Z
-- Caroline County public bid board: checked; last attempt 2026-12-22T16:50:39Z
+- Caroline County public bid board: checked; last attempt 2026-12-22T22:00:28Z
 - Fredericksburg public bid board: degraded; last attempt 2026-12-22T16:50:39Z
-- Loudoun County public bid board: checked; last attempt 2026-12-22T16:50:39Z
-- Wicomico County public bid board: checked; last attempt 2026-12-22T16:50:39Z
+- Loudoun County public bid board: checked; last attempt 2026-12-22T22:00:28Z
+- Wicomico County public bid board: checked; last attempt 2026-12-22T22:00:28Z
 - Hampton public bid board: degraded; last attempt 2026-12-22T16:50:39Z
-- EPA national Brownfields selection discovery: checked; last attempt 2026-12-21T19:01:31Z
-- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-22T16:50:39Z
-- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-22T16:50:39Z
+- EPA national Brownfields selection discovery: checked; last attempt 2026-12-22T22:00:28Z
+- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-22T22:00:28Z
+- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-22T22:00:28Z
 - Salem public bid board: degraded; last attempt 2026-12-22T16:50:39Z
-- Town of La Plata public bid board: checked; last attempt 2026-12-22T16:50:39Z
-- Queen Anne’s County public bid board: checked; last attempt 2026-12-22T16:50:39Z
-- Suffolk public bid board: checked; last attempt 2026-12-22T16:50:39Z
+- Town of La Plata public bid board: checked; last attempt 2026-12-22T22:00:28Z
+- Queen Anne’s County public bid board: checked; last attempt 2026-12-22T22:00:28Z
+- Suffolk public bid board: checked; last attempt 2026-12-22T22:00:28Z
 - Falls Church public bid board: degraded; last attempt 2026-12-22T16:50:39Z
 Attention: danville-bids: Unrecognized bid detail layout
 Attention: lynchburg-bids: Listing layout not recognized; zero results cannot be confirmed
