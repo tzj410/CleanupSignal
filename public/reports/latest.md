@@ -1,6 +1,6 @@
 # CleanupSignal — environmental project brief
 
-Generated: 2026-12-25T06:08:20Z
+Generated: 2026-12-25T13:53:46Z
 
 Funding signals are announced grant selections, not executed awards, open bids or available contractor funds. Check official notices before acting.
 
@@ -8,55 +8,47 @@ Coverage: Maryland, Virginia and DC. DC may have no verified records.
 
 ## Source health
 
-- EPA FY2026 Maryland selections: verified; checked 2026-12-25T06:08:20Z
-- EPA FY2026 Virginia selections: verified; checked 2026-12-25T06:08:20Z
+- EPA FY2026 Maryland selections: verified; checked 2026-12-25T13:53:46Z
+- EPA FY2026 Virginia selections: verified; checked 2026-12-25T13:53:46Z
 - SAM.gov opportunities API: verified; checked 2026-12-24T23:29:02Z
 
 ## Latest refresh
 
-Compared with: 2026-12-24T23:29:02Z
-0 new records; 1 materially changed records.
+Compared with: 2026-12-25T06:08:20Z
+0 new records; 0 materially changed records.
 No new records discovered in this refresh.
 
-- Annapolis public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Danville public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Annapolis public bid board: checked; last attempt 2026-12-25T13:53:46Z
+- Danville public bid board: degraded; last attempt 2026-12-25T13:53:46Z
 - Maryland eMMA: manual; last attempt manual reference only
 - Virginia eVA: manual; last attempt manual reference only
 - Anne Arundel County / Harbor: manual; last attempt manual reference only
-- D.C. OCP public solicitations: checked; last attempt 2026-12-25T06:08:20Z
-- Warrenton public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Frederick County public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Lynchburg public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Franklin County public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Harford County official open opportunities: degraded; last attempt 2026-12-25T06:08:20Z
-- Caroline County public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Fredericksburg public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Loudoun County public bid board: checked; last attempt 2026-12-25T06:08:20Z
-- Wicomico County public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Hampton public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- D.C. OCP public solicitations: checked; last attempt 2026-12-25T13:53:46Z
+- Warrenton public bid board: checked; last attempt 2026-12-25T13:53:46Z
+- Frederick County public bid board: checked; last attempt 2026-12-25T13:53:46Z
+- Lynchburg public bid board: degraded; last attempt 2026-12-25T13:53:46Z
+- Franklin County public bid board: checked; last attempt 2026-12-25T13:53:46Z
+- Harford County official open opportunities: degraded; last attempt 2026-12-25T13:53:46Z
+- Caroline County public bid board: checked; last attempt 2026-12-25T13:53:46Z
+- Fredericksburg public bid board: degraded; last attempt 2026-12-25T13:53:46Z
+- Loudoun County public bid board: checked; last attempt 2026-12-25T13:53:46Z
+- Wicomico County public bid board: checked; last attempt 2026-12-25T13:53:46Z
+- Hampton public bid board: degraded; last attempt 2026-12-25T13:53:46Z
 - EPA national Brownfields selection discovery: checked; last attempt 2026-12-24T23:29:02Z
-- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-25T06:08:20Z
-- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-25T06:08:20Z
-- Salem public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Town of La Plata public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Queen Anne’s County public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-- Suffolk public bid board: checked; last attempt 2026-12-25T06:08:20Z
-- Falls Church public bid board: degraded; last attempt 2026-12-25T06:08:20Z
-Attention: annapolis-bids: source network failure
-Attention: danville-bids: source network failure
-Attention: warrenton-bids: source network failure
-Attention: frederick-bids: source network failure
+- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-25T13:53:46Z
+- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-25T13:53:46Z
+- Salem public bid board: degraded; last attempt 2026-12-25T13:53:46Z
+- Town of La Plata public bid board: checked; last attempt 2026-12-25T13:53:46Z
+- Queen Anne’s County public bid board: checked; last attempt 2026-12-25T13:53:46Z
+- Suffolk public bid board: checked; last attempt 2026-12-25T13:53:46Z
+- Falls Church public bid board: degraded; last attempt 2026-12-25T13:53:46Z
+Attention: danville-bids: Unrecognized bid detail layout
 Attention: lynchburg-bids: Listing layout not recognized; zero results cannot be confirmed
-Attention: franklin-bids: source network failure
-Attention: harford-listing: source network failure
-Attention: caroline-bids: source network failure
+Attention: harford-listing: Harford listing layout changed; empty results are not confirmed
 Attention: fredericksburg-bids: source HTTP failure 403
-Attention: wicomico-bids: source network failure
 Attention: hampton-bids: source HTTP failure 403
-Attention: salem-bids: source network failure
-Attention: laplata-bids: source network failure
-Attention: qac-bids: source network failure
-Attention: fallschurch-bids: source network failure
+Attention: salem-bids: Unrecognized bid detail layout
+Attention: fallschurch-bids: Unrecognized bid detail layout
 
 ## Project signals
 
@@ -72,7 +64,7 @@ Next step: Review the official scope, eligibility, site visits, attachments and 
 
 Source: https://www.carolinemd.org/bids.aspx?bidID=163
 
-Status note: Latest source check failed. Current bid status is unconfirmed.
+Status note: No longer present on the checked listing; verify current status at the source.
 
 
 ### Second Phase of the Greensboro Stormwater Management, Restoration and Resilience Project.
@@ -87,7 +79,7 @@ Next step: Review the official scope, eligibility, site visits, attachments and 
 
 Source: https://www.carolinemd.org/bids.aspx?bidID=164
 
-Status note: Latest source check failed. Current bid status is unconfirmed.
+Status note: No longer present on the checked listing; verify current status at the source.
 
 
 ### IFB-26-27-004 AA-Demo 6 Properties Bid Tab
