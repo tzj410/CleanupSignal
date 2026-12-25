@@ -1,6 +1,6 @@
 # CleanupSignal — environmental project brief
 
-Generated: 2026-12-24T23:29:02Z
+Generated: 2026-12-25T06:08:20Z
 
 Funding signals are announced grant selections, not executed awards, open bids or available contractor funds. Check official notices before acting.
 
@@ -8,46 +8,54 @@ Coverage: Maryland, Virginia and DC. DC may have no verified records.
 
 ## Source health
 
-- EPA FY2026 Maryland selections: verified; checked 2026-12-24T23:29:02Z
-- EPA FY2026 Virginia selections: verified; checked 2026-12-24T23:29:02Z
+- EPA FY2026 Maryland selections: verified; checked 2026-12-25T06:08:20Z
+- EPA FY2026 Virginia selections: verified; checked 2026-12-25T06:08:20Z
 - SAM.gov opportunities API: verified; checked 2026-12-24T23:29:02Z
 
 ## Latest refresh
 
-Compared with: 2026-12-24T18:48:05Z
+Compared with: 2026-12-24T23:29:02Z
 0 new records; 1 materially changed records.
 No new records discovered in this refresh.
 
-- Annapolis public bid board: checked; last attempt 2026-12-24T23:29:02Z
-- Danville public bid board: degraded; last attempt 2026-12-24T18:48:05Z
+- Annapolis public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Danville public bid board: degraded; last attempt 2026-12-25T06:08:20Z
 - Maryland eMMA: manual; last attempt manual reference only
 - Virginia eVA: manual; last attempt manual reference only
 - Anne Arundel County / Harbor: manual; last attempt manual reference only
-- D.C. OCP public solicitations: checked; last attempt 2026-12-24T23:29:02Z
-- Warrenton public bid board: checked; last attempt 2026-12-24T23:29:02Z
-- Frederick County public bid board: checked; last attempt 2026-12-24T23:29:02Z
-- Lynchburg public bid board: degraded; last attempt 2026-12-24T18:48:05Z
-- Franklin County public bid board: checked; last attempt 2026-12-24T23:29:02Z
-- Harford County official open opportunities: degraded; last attempt 2026-12-24T18:48:05Z
-- Caroline County public bid board: checked; last attempt 2026-12-24T23:29:02Z
-- Fredericksburg public bid board: degraded; last attempt 2026-12-24T18:48:05Z
-- Loudoun County public bid board: checked; last attempt 2026-12-24T23:29:02Z
-- Wicomico County public bid board: checked; last attempt 2026-12-24T23:29:02Z
-- Hampton public bid board: degraded; last attempt 2026-12-24T18:48:05Z
+- D.C. OCP public solicitations: checked; last attempt 2026-12-25T06:08:20Z
+- Warrenton public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Frederick County public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Lynchburg public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Franklin County public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Harford County official open opportunities: degraded; last attempt 2026-12-25T06:08:20Z
+- Caroline County public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Fredericksburg public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Loudoun County public bid board: checked; last attempt 2026-12-25T06:08:20Z
+- Wicomico County public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Hampton public bid board: degraded; last attempt 2026-12-25T06:08:20Z
 - EPA national Brownfields selection discovery: checked; last attempt 2026-12-24T23:29:02Z
-- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-24T23:29:02Z
-- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-24T23:29:02Z
-- Salem public bid board: degraded; last attempt 2026-12-24T18:48:05Z
-- Town of La Plata public bid board: checked; last attempt 2026-12-24T23:29:02Z
-- Queen Anne’s County public bid board: checked; last attempt 2026-12-24T23:29:02Z
-- Suffolk public bid board: checked; last attempt 2026-12-24T23:29:02Z
-- Falls Church public bid board: degraded; last attempt 2026-12-24T18:48:05Z
+- Montgomery County official active-solicitation feed: checked; last attempt 2026-12-25T06:08:20Z
+- Upper Occoquan Service Authority solicitations: checked; last attempt 2026-12-25T06:08:20Z
+- Salem public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Town of La Plata public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Queen Anne’s County public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+- Suffolk public bid board: checked; last attempt 2026-12-25T06:08:20Z
+- Falls Church public bid board: degraded; last attempt 2026-12-25T06:08:20Z
+Attention: annapolis-bids: source network failure
 Attention: danville-bids: source network failure
+Attention: warrenton-bids: source network failure
+Attention: frederick-bids: source network failure
 Attention: lynchburg-bids: Listing layout not recognized; zero results cannot be confirmed
+Attention: franklin-bids: source network failure
 Attention: harford-listing: source network failure
+Attention: caroline-bids: source network failure
 Attention: fredericksburg-bids: source HTTP failure 403
+Attention: wicomico-bids: source network failure
 Attention: hampton-bids: source HTTP failure 403
 Attention: salem-bids: source network failure
+Attention: laplata-bids: source network failure
+Attention: qac-bids: source network failure
 Attention: fallschurch-bids: source network failure
 
 ## Project signals
@@ -64,7 +72,7 @@ Next step: Review the official scope, eligibility, site visits, attachments and 
 
 Source: https://www.carolinemd.org/bids.aspx?bidID=163
 
-Status note: No longer present on the checked listing; verify current status at the source.
+Status note: Latest source check failed. Current bid status is unconfirmed.
 
 
 ### Second Phase of the Greensboro Stormwater Management, Restoration and Resilience Project.
@@ -79,7 +87,7 @@ Next step: Review the official scope, eligibility, site visits, attachments and 
 
 Source: https://www.carolinemd.org/bids.aspx?bidID=164
 
-Status note: No longer present on the checked listing; verify current status at the source.
+Status note: Latest source check failed. Current bid status is unconfirmed.
 
 
 ### IFB-26-27-004 AA-Demo 6 Properties Bid Tab
@@ -264,7 +272,7 @@ Status note: No longer present on the checked listing; verify current status at 
 
 ### FY27 OCTO Digital Document Accessibility Remediation Services
 
-DC · Closed or deadline passed · verified
+DC · Current status unconfirmed · stale
 
 District procurement notice: FY27 OCTO Digital Document Accessibility Remediation Services. Market: Open. Review official procurement documents, registration, eligibility and amendments.
 
@@ -274,7 +282,7 @@ Next step: Confirm scope, mandatory meetings, market restrictions and amendments
 
 Source: https://contracts.ocp.dc.gov/solicitations/details?id=Doc859333
 
-Status note: Official portal status and closing date checked. Dates are interpreted in America/New_York; review amendments before responding.
+Status note: No longer present on the checked listing; verify current status at the source.
 
 
 ### FY27-Laboratory Testing and Drug Services - DYRS

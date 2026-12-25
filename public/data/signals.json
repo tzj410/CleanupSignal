@@ -1,18 +1,18 @@
 {
-  "generatedAt": "2026-12-24T23:29:02Z",
+  "generatedAt": "2026-12-25T06:08:20Z",
   "sources": [
     {
       "id": "epa-md-2026",
       "name": "EPA FY2026 Maryland selections",
       "url": "https://www.epa.gov/newsreleases/epa-announces-55-million-brownfields-grants-revitalize-communities-maryland",
-      "lastChecked": "2026-12-24T23:29:02Z",
+      "lastChecked": "2026-12-25T06:08:20Z",
       "status": "verified"
     },
     {
       "id": "epa-va-2026",
       "name": "EPA FY2026 Virginia selections",
       "url": "https://www.epa.gov/newsreleases/epa-announces-over-101-million-brownfields-grants-revitalize-communities-virginia",
-      "lastChecked": "2026-12-24T23:29:02Z",
+      "lastChecked": "2026-12-25T06:08:20Z",
       "status": "verified"
     },
     {
@@ -21,7 +21,7 @@
       "url": "https://open.gsa.gov/api/get-opportunities-public-api/",
       "lastChecked": "2026-12-24T23:29:02Z",
       "status": "verified",
-      "note": "90-day national NAICS search, filtered to MD, VA and DC, for NAICS 541620 and 562910; federal notices only. Not comprehensive coverage."
+      "note": "Federal discovery runs at most once every 24 hours; last successful check 2026-12-24T23:29:02Z. Local and D.C. sources run hourly. Coverage: NAICS 541620 and 562910 in MD, VA and DC."
     }
   ],
   "signals": [
@@ -43,7 +43,7 @@
       "nextStep": "Review the official scope, eligibility, site visits, attachments and amendments before deciding whether to bid.",
       "verifiedAt": "2026-12-18T09:40:52Z",
       "verification": "stale",
-      "statusNote": "No longer present on the checked listing; verify current status at the source.",
+      "statusNote": "Latest source check failed. Current bid status is unconfirmed.",
       "noticeType": "Local procurement notice",
       "sourceCategory": "General Services",
       "contactText": "Nicole Pearce Caroline County Department of Finance npearce@carolinemd.org",
@@ -386,7 +386,7 @@
       "nextStep": "Review the official scope, eligibility, site visits, attachments and amendments before deciding whether to bid.",
       "verifiedAt": "2026-12-18T09:40:52Z",
       "verification": "stale",
-      "statusNote": "No longer present on the checked listing; verify current status at the source.",
+      "statusNote": "Latest source check failed. Current bid status is unconfirmed.",
       "noticeType": "Local procurement notice",
       "sourceCategory": "General Services",
       "contactText": "",
@@ -2014,7 +2014,7 @@
       "jurisdiction": "DC",
       "locality": "Washington, DC",
       "category": "Cleanup",
-      "status": "closed",
+      "status": "unconfirmed",
       "amount": null,
       "deadline": "2026-12-24T15:30:00-05:00",
       "announcedAt": "2026-12-15",
@@ -2024,9 +2024,9 @@
       "summary": "District procurement notice: FY27 OCTO Digital Document Accessibility Remediation Services. Market: Open. Review official procurement documents, registration, eligibility and amendments.",
       "nextStep": "Confirm scope, mandatory meetings, market restrictions and amendments with the contracting office before bidding.",
       "verifiedAt": "2026-12-24T23:29:02Z",
-      "verification": "verified",
+      "verification": "stale",
       "noticeType": "District procurement notice",
-      "statusNote": "Official portal status and closing date checked. Dates are interpreted in America/New_York; review amendments before responding.",
+      "statusNote": "No longer present on the checked listing; verify current status at the source.",
       "contactText": "Heather Reynolds / heather.reynolds2@dc.gov",
       "solicitationNumber": "Doc859333",
       "officialDescription": "FY27 OCTO Digital Document Accessibility Remediation Services",
@@ -2037,12 +2037,12 @@
       ],
       "prebidAttendance": "not-stated",
       "documentReview": "Linked documents have not been independently read or checked for later amendments.",
-      "evidenceFingerprint": "d7a0f2024c3dda4c46002cb2e8636e564975db3250cfd9f1b0bfb0aeed0aec7c",
+      "evidenceFingerprint": "a6f335017a4e4c6ab86344c8ef588374603d451a47ac06c8170e957b2851f437",
       "documentChanges": [
         {
           "kind": "status-changed",
-          "before": "open-solicitation",
-          "after": "closed"
+          "before": "closed",
+          "after": "unconfirmed"
         }
       ],
       "changeHistory": [
@@ -2069,6 +2069,12 @@
           "kind": "status-changed",
           "before": "open-solicitation",
           "after": "closed"
+        },
+        {
+          "at": "2026-12-25T06:08:20Z",
+          "kind": "status-changed",
+          "before": "closed",
+          "after": "unconfirmed"
         }
       ],
       "serviceTags": [
@@ -2136,7 +2142,7 @@
       "sourceUrl": "https://contracts.ocp.dc.gov/solicitations/details?id=Doc859647",
       "summary": "District procurement notice: FY27-Laboratory Testing and Drug Services - DYRS. Market: Open. Review official procurement documents, registration, eligibility and amendments.",
       "nextStep": "Confirm scope, mandatory meetings, market restrictions and amendments with the contracting office before bidding.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "noticeType": "District procurement notice",
       "statusNote": "Official portal status and closing date checked. Dates are interpreted in America/New_York; review amendments before responding.",
@@ -2157,7 +2163,7 @@
         "selected": 0,
         "extracted": 0,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-24T23:29:02Z"
+        "checkedAt": "2026-12-25T06:08:20Z"
       },
       "documentChanges": [],
       "changeHistory": [],
@@ -2323,7 +2329,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Cleanup selection for the City of Annapolis Department of Public Works site.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Resilience Authority of Annapolis and Anne Arundel County",
@@ -2432,7 +2438,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Danville",
@@ -2543,7 +2549,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Regional brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Virginia’s Gateway Region, Inc.",
@@ -2650,7 +2656,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Cleanup selection for the former Leas & McVitty/New River Tannery.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Giles County",
@@ -2751,7 +2757,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Multipurpose brownfields selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Martinsville",
@@ -2866,7 +2872,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Regional brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Mount Rogers Planning District Commission",
@@ -2973,7 +2979,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Cleanup selection for the former Pamunkey Community Dump.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Pamunkey Indian Tribe",
@@ -3074,7 +3080,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Pittsylvania County",
@@ -3181,7 +3187,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "State brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Virginia Department of Environmental Quality",
@@ -3288,7 +3294,7 @@
       "sourceName": "U.S. EPA · FY2026 Brownfields selections",
       "summary": "Regional brownfields assessment selection.",
       "nextStep": "Check recipient procurement notices and confirm award and contractor selection status.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "evidenceTerms": [
         "Tri-County Council for Western Maryland",
@@ -4717,7 +4723,7 @@
       "sourceUrl": "https://data.montgomerycountymd.gov/Government/Solicitations/eeq6-nnwe#1197679",
       "summary": "Official county active-solicitation feed: HVAC Water Treatment Services. The feed supplies a closing date but does not establish the closing time.",
       "nextStep": "Search the solicitation number on the county procurement portal and confirm closing time, amendments and eligibility.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "solicitationNumber": "1197679",
       "statusNote": "Active source label only; no timezone-aware deadline is confirmed. Not counted as a verified open bid.",
@@ -5898,7 +5904,7 @@
         "selected": 0,
         "extracted": 0,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-24T23:29:02Z"
+        "checkedAt": "2026-12-25T06:08:20Z"
       },
       "documentReview": "0 of 0 linked documents have text excerpts from selected PDFs. Scans, oversized files and unselected attachments still require manual review. Official documents control.",
       "documentChanges": [],
@@ -6356,7 +6362,7 @@
         "selected": 0,
         "extracted": 0,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-24T23:29:02Z"
+        "checkedAt": "2026-12-25T06:08:20Z"
       },
       "documentReview": "0 of 0 linked documents have text excerpts from selected PDFs. Scans, oversized files and unselected attachments still require manual review. Official documents control.",
       "documentChanges": [],
@@ -6372,29 +6378,6 @@
           "phrase": "562910"
         }
       },
-      "alsoListedBy": [
-        {
-          "id": "sam-1b02ccdcd2274896b10fe4d01eaceff7",
-          "name": "SAM.gov",
-          "url": "https://sam.gov/opp/1b02ccdcd2274896b10fe4d01eaceff7/view",
-          "deadline": "2026-12-23T12:00:00-05:00",
-          "status": "unconfirmed"
-        },
-        {
-          "id": "sam-742095496fef45358c7b232ca4ec0637",
-          "name": "SAM.gov",
-          "url": "https://sam.gov/opp/742095496fef45358c7b232ca4ec0637/view",
-          "deadline": "2026-12-23T12:00:00-05:00",
-          "status": "unconfirmed"
-        },
-        {
-          "id": "sam-fafde04d2a5e4f18906812e2414ecd48",
-          "name": "SAM.gov",
-          "url": "https://sam.gov/opp/fafde04d2a5e4f18906812e2414ecd48/view",
-          "deadline": "2026-12-23T12:00:00-05:00",
-          "status": "unconfirmed"
-        }
-      ],
       "qualificationChecklist": [
         {
           "id": "scope",
@@ -6433,7 +6416,30 @@
           "evidence": []
         }
       ],
-      "requiredBusinessCertifications": []
+      "requiredBusinessCertifications": [],
+      "alsoListedBy": [
+        {
+          "id": "sam-1b02ccdcd2274896b10fe4d01eaceff7",
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/1b02ccdcd2274896b10fe4d01eaceff7/view",
+          "deadline": "2026-12-23T12:00:00-05:00",
+          "status": "unconfirmed"
+        },
+        {
+          "id": "sam-742095496fef45358c7b232ca4ec0637",
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/742095496fef45358c7b232ca4ec0637/view",
+          "deadline": "2026-12-23T12:00:00-05:00",
+          "status": "unconfirmed"
+        },
+        {
+          "id": "sam-fafde04d2a5e4f18906812e2414ecd48",
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/fafde04d2a5e4f18906812e2414ecd48/view",
+          "deadline": "2026-12-23T12:00:00-05:00",
+          "status": "unconfirmed"
+        }
+      ]
     },
     {
       "id": "sam-ea6bb70c20784a8792bed496899b7629",
@@ -6463,7 +6469,7 @@
         "selected": 0,
         "extracted": 0,
         "maximumPagesPerPDF": 80,
-        "checkedAt": "2026-12-24T23:29:02Z"
+        "checkedAt": "2026-12-25T06:08:20Z"
       },
       "documentReview": "0 of 0 linked documents have text excerpts from selected PDFs. Scans, oversized files and unselected attachments still require manual review. Official documents control.",
       "documentChanges": [],
@@ -6484,22 +6490,6 @@
           "phrase": "562910"
         }
       },
-      "alsoListedBy": [
-        {
-          "id": "sam-569ca8b8680c47dfa5281f2fa2e19079",
-          "name": "SAM.gov",
-          "url": "https://sam.gov/opp/569ca8b8680c47dfa5281f2fa2e19079/view",
-          "deadline": "2026-01-04T14:00:00-05:00",
-          "status": "unconfirmed"
-        },
-        {
-          "id": "sam-b88a1538330e4410b563084bb90970f4",
-          "name": "SAM.gov",
-          "url": "https://sam.gov/opp/b88a1538330e4410b563084bb90970f4/view",
-          "deadline": "2026-12-16T14:00:00-05:00",
-          "status": "unconfirmed"
-        }
-      ],
       "qualificationChecklist": [
         {
           "id": "scope",
@@ -6538,7 +6528,23 @@
           "evidence": []
         }
       ],
-      "requiredBusinessCertifications": []
+      "requiredBusinessCertifications": [],
+      "alsoListedBy": [
+        {
+          "id": "sam-569ca8b8680c47dfa5281f2fa2e19079",
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/569ca8b8680c47dfa5281f2fa2e19079/view",
+          "deadline": "2026-01-04T14:00:00-05:00",
+          "status": "unconfirmed"
+        },
+        {
+          "id": "sam-b88a1538330e4410b563084bb90970f4",
+          "name": "SAM.gov",
+          "url": "https://sam.gov/opp/b88a1538330e4410b563084bb90970f4/view",
+          "deadline": "2026-12-16T14:00:00-05:00",
+          "status": "unconfirmed"
+        }
+      ]
     },
     {
       "id": "sam-fafde04d2a5e4f18906812e2414ecd48",
@@ -7344,7 +7350,7 @@
       "sourceUrl": "https://uosa.org/current-solicitations/#27-09",
       "summary": "Wastewater authority public procurement listing: Yorkshire Park Interceptor upgrade. Review the source-listed solicitation and all addenda.",
       "nextStep": "Confirm current status and documents on the authority page and eVA before bidding.",
-      "verifiedAt": "2026-12-24T23:29:02Z",
+      "verifiedAt": "2026-12-25T06:08:20Z",
       "verification": "verified",
       "solicitationNumber": "27-09",
       "prebidMeeting": "12/16/2026 10:00 AM",
@@ -7434,9 +7440,9 @@
     "Federal solicitation discovery requires a free SAM.gov API key."
   ],
   "operations": {
-    "generatedAt": "2026-12-24T23:29:02Z",
+    "generatedAt": "2026-12-25T06:08:20Z",
     "comparison": {
-      "comparedTo": "2026-12-24T18:48:05Z",
+      "comparedTo": "2026-12-24T23:29:02Z",
       "newIds": [],
       "changed": [
         {
@@ -7458,16 +7464,12 @@
         "locality": "Annapolis",
         "mode": "civic",
         "note": "Hourly public-listing scan; relevant detail pages are checked before importing notices.",
-        "lastChecked": "2026-12-24T23:29:02Z",
-        "status": "checked",
+        "lastChecked": "2026-12-25T06:08:20Z",
+        "status": "degraded",
         "lastSuccess": "2026-12-24T23:29:02Z",
-        "listingCount": 2,
-        "matchingCount": 0,
-        "listingHash": "3113fd01efe894223f385289e4a65f2833ae3758c95a0b053317cebd9d2920ec",
-        "checkedEmpty": false,
-        "collectionDurationMs": 514,
-        "consecutiveFailures": 0,
-        "listingChanged": false
+        "error": "source network failure",
+        "consecutiveFailures": 1,
+        "nextRetryAt": "2026-12-25T07:08:20Z"
       },
       {
         "id": "danville-bids",
@@ -7477,13 +7479,12 @@
         "locality": "Danville",
         "mode": "civic",
         "note": "Hourly public-listing scan; responder lists, bid tabs and conflicting statuses are not treated as open bids.",
-        "lastChecked": "2026-12-24T18:48:05Z",
-        "lastSuccess": "2026-12-20T01:00:24Z",
-        "nextRetryAt": "2026-12-25T00:48:05Z",
-        "consecutiveFailures": 15,
-        "error": "source network failure",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "degraded",
-        "retryPaused": true
+        "lastSuccess": "2026-12-20T01:00:24Z",
+        "error": "source network failure",
+        "consecutiveFailures": 16,
+        "nextRetryAt": "2026-12-25T12:08:20Z"
       },
       {
         "id": "emma",
@@ -7533,14 +7534,14 @@
         "locality": "Washington, DC",
         "mode": "dc-api",
         "note": "Public portal search and environmental notice details checked hourly. Coverage is limited to notices returned by OCP; independent agencies may publish elsewhere.",
-        "lastChecked": "2026-12-24T23:29:02Z",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-24T23:29:02Z",
-        "listingCount": 21,
-        "matchingCount": 2,
-        "listingHash": "3bf2a0658ce3dc9fe127016b61d9967ef6f55e2b922119444130046c4179c838",
+        "lastSuccess": "2026-12-25T06:08:20Z",
+        "listingCount": 20,
+        "matchingCount": 1,
+        "listingHash": "a66f699756637ee005facff72ac7b6d9363ba8fdf2c3dce0382806096c56169b",
         "checkedEmpty": false,
-        "collectionDurationMs": 349,
+        "collectionDurationMs": 400,
         "consecutiveFailures": 0,
         "listingChanged": true
       },
@@ -7552,16 +7553,12 @@
         "locality": "Warrenton",
         "mode": "civic",
         "note": "Hourly public-listing scan; no relevant invitations are inferred from an empty board.",
-        "lastChecked": "2026-12-24T23:29:02Z",
-        "status": "checked",
+        "lastChecked": "2026-12-25T06:08:20Z",
+        "status": "degraded",
         "lastSuccess": "2026-12-24T23:29:02Z",
-        "listingCount": 1,
-        "matchingCount": 0,
-        "listingHash": "e29ad595b6094d878ed94299d99e2a309652b21511522087173192461a513d5b",
-        "checkedEmpty": false,
-        "collectionDurationMs": 472,
-        "consecutiveFailures": 0,
-        "listingChanged": false
+        "error": "source network failure",
+        "consecutiveFailures": 1,
+        "nextRetryAt": "2026-12-25T07:08:20Z"
       },
       {
         "id": "frederick-bids",
@@ -7571,16 +7568,12 @@
         "locality": "Frederick County",
         "mode": "civic",
         "note": "Checks this public board only. County links to other procurement platforms are not included.",
-        "lastChecked": "2026-12-24T23:29:02Z",
-        "status": "checked",
+        "lastChecked": "2026-12-25T06:08:20Z",
+        "status": "degraded",
         "lastSuccess": "2026-12-24T23:29:02Z",
-        "listingCount": 0,
-        "matchingCount": 0,
-        "listingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checkedEmpty": true,
-        "collectionDurationMs": 676,
-        "consecutiveFailures": 0,
-        "listingChanged": false
+        "error": "source network failure",
+        "consecutiveFailures": 1,
+        "nextRetryAt": "2026-12-25T07:08:20Z"
       },
       {
         "id": "lynchburg-bids",
@@ -7590,13 +7583,12 @@
         "locality": "Lynchburg",
         "mode": "civic",
         "note": "Hourly public-listing scan; relevant notices and amendments require official review.",
-        "lastChecked": "2026-12-24T18:48:05Z",
-        "lastSuccess": "2026-12-19T21:23:54Z",
-        "nextRetryAt": "2026-12-25T00:48:05Z",
-        "consecutiveFailures": 16,
-        "error": "Listing layout not recognized; zero results cannot be confirmed",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "degraded",
-        "retryPaused": true
+        "lastSuccess": "2026-12-19T21:23:54Z",
+        "error": "Listing layout not recognized; zero results cannot be confirmed",
+        "consecutiveFailures": 17,
+        "nextRetryAt": "2026-12-25T12:08:20Z"
       },
       {
         "id": "franklin-bids",
@@ -7606,16 +7598,12 @@
         "locality": "Franklin County",
         "mode": "civic",
         "note": "Hourly public-listing scan; unrelated notices are excluded.",
-        "lastChecked": "2026-12-24T23:29:02Z",
-        "status": "checked",
+        "lastChecked": "2026-12-25T06:08:20Z",
+        "status": "degraded",
         "lastSuccess": "2026-12-24T23:29:02Z",
-        "listingCount": 2,
-        "matchingCount": 0,
-        "listingHash": "db994388294a810d7925f3a0d64a53ad17e54861a1b01e8e5afdd039a3da4707",
-        "checkedEmpty": false,
-        "collectionDurationMs": 486,
-        "consecutiveFailures": 0,
-        "listingChanged": false
+        "error": "source network failure",
+        "consecutiveFailures": 1,
+        "nextRetryAt": "2026-12-25T07:08:20Z"
       },
       {
         "id": "harford-listing",
@@ -7625,13 +7613,12 @@
         "locality": "Harford County",
         "mode": "harford-listing",
         "note": "Checks the official county open-opportunity listing and its stated closing times. Full Bonfire documents and amendments require bidder review.",
-        "lastChecked": "2026-12-24T18:48:05Z",
-        "lastSuccess": "2026-12-20T01:00:24Z",
-        "nextRetryAt": "2026-12-25T00:48:05Z",
-        "consecutiveFailures": 15,
-        "error": "source network failure",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "degraded",
-        "retryPaused": true
+        "lastSuccess": "2026-12-20T01:00:24Z",
+        "error": "source network failure",
+        "consecutiveFailures": 16,
+        "nextRetryAt": "2026-12-25T12:08:20Z"
       },
       {
         "id": "caroline-bids",
@@ -7642,16 +7629,12 @@
         "agency": "Caroline County Government",
         "mode": "civic",
         "note": "Checks relevant notices on this county board; not statewide coverage.",
-        "lastChecked": "2026-12-24T23:29:02Z",
-        "status": "checked",
+        "lastChecked": "2026-12-25T06:08:20Z",
+        "status": "degraded",
         "lastSuccess": "2026-12-24T23:29:02Z",
-        "listingCount": 1,
-        "matchingCount": 0,
-        "listingHash": "38ee86520d166804202a47748861c4db92703958010bcb34d5e669f170144592",
-        "checkedEmpty": false,
-        "collectionDurationMs": 520,
-        "consecutiveFailures": 0,
-        "listingChanged": false
+        "error": "source network failure",
+        "consecutiveFailures": 1,
+        "nextRetryAt": "2026-12-25T07:08:20Z"
       },
       {
         "id": "fredericksburg-bids",
@@ -7661,13 +7644,12 @@
         "locality": "Fredericksburg",
         "mode": "civic",
         "note": "Checks relevant notices on the public city board; unrelated notices are excluded.",
-        "lastChecked": "2026-12-24T18:48:05Z",
-        "lastSuccess": "2026-10-25T04:15:29Z",
-        "nextRetryAt": "2026-12-25T00:48:05Z",
-        "consecutiveFailures": 20,
-        "error": "source HTTP failure 403",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "degraded",
-        "retryPaused": true
+        "lastSuccess": "2026-10-25T04:15:29Z",
+        "error": "source HTTP failure 403",
+        "consecutiveFailures": 20,
+        "nextRetryAt": "2026-12-25T12:08:20Z"
       },
       {
         "id": "loudoun-bids",
@@ -7678,14 +7660,14 @@
         "agency": "Loudoun County Government",
         "mode": "civic",
         "note": "Hourly public board scan, including source-stated amendments and document references. Full attachments require bidder review.",
-        "lastChecked": "2026-12-24T23:29:02Z",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-24T23:29:02Z",
+        "lastSuccess": "2026-12-25T06:08:20Z",
         "listingCount": 11,
         "matchingCount": 0,
         "listingHash": "d9d95cdbdccdb294c443b0a7d6ad46b036d54961fc61299f5634193a7bcd6790",
         "checkedEmpty": false,
-        "collectionDurationMs": 343,
+        "collectionDurationMs": 429,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -7698,16 +7680,12 @@
         "agency": "Wicomico County Government",
         "mode": "civic",
         "note": "Hourly scan of this board. An empty board does not establish that no county opportunities exist on other platforms.",
-        "lastChecked": "2026-12-24T23:29:02Z",
-        "status": "checked",
+        "lastChecked": "2026-12-25T06:08:20Z",
+        "status": "degraded",
         "lastSuccess": "2026-12-24T23:29:02Z",
-        "listingCount": 0,
-        "matchingCount": 0,
-        "listingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checkedEmpty": true,
-        "collectionDurationMs": 495,
-        "consecutiveFailures": 0,
-        "listingChanged": false
+        "error": "source network failure",
+        "consecutiveFailures": 1,
+        "nextRetryAt": "2026-12-25T07:08:20Z"
       },
       {
         "id": "hampton-bids",
@@ -7718,13 +7696,12 @@
         "agency": "City of Hampton",
         "mode": "civic",
         "note": "Hourly scan of environmental titles on this board. Other purchasing platforms and unrelated construction are outside coverage.",
-        "lastChecked": "2026-12-24T18:48:05Z",
-        "lastSuccess": "2026-10-25T04:15:29Z",
-        "nextRetryAt": "2026-12-25T00:48:05Z",
-        "consecutiveFailures": 20,
-        "error": "source HTTP failure 403",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "degraded",
-        "retryPaused": true
+        "lastSuccess": "2026-10-25T04:15:29Z",
+        "error": "source HTTP failure 403",
+        "consecutiveFailures": 20,
+        "nextRetryAt": "2026-12-25T12:08:20Z"
       },
       {
         "id": "epa-discovery",
@@ -7746,7 +7723,8 @@
         ],
         "collectionDurationMs": 612,
         "consecutiveFailures": 0,
-        "listingChanged": false
+        "listingChanged": false,
+        "scheduledReuse": true
       },
       {
         "id": "montgomery-open-data",
@@ -7756,14 +7734,14 @@
         "locality": "Montgomery County",
         "mode": "montgomery-open-data",
         "note": "Hourly read of the official active-solicitation open-data API. Date-only closing fields never establish verified open-bid status.",
-        "lastChecked": "2026-12-24T23:29:02Z",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-24T23:29:02Z",
+        "lastSuccess": "2026-12-25T06:08:20Z",
         "listingCount": 24,
         "matchingCount": 1,
         "listingHash": "3d1bac5b174790a83a547b4f58b8de30977af94ef61472653535d95f7d3df53a",
         "checkedEmpty": false,
-        "collectionDurationMs": 315,
+        "collectionDurationMs": 289,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -7775,14 +7753,14 @@
         "locality": "Northern Virginia",
         "mode": "uosa-table",
         "note": "Hourly public authority mirror of its eVA solicitations. Only the current table is scanned; expired dates remain closed.",
-        "lastChecked": "2026-12-24T23:29:02Z",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-24T23:29:02Z",
+        "lastSuccess": "2026-12-25T06:08:20Z",
         "listingCount": 3,
         "matchingCount": 1,
         "listingHash": "c17eb87bfbc6c68d1a7663afc4b2811b845bdc4a9f413212667318c97e899e98",
         "checkedEmpty": false,
-        "collectionDurationMs": 152,
+        "collectionDurationMs": 486,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -7795,13 +7773,12 @@
         "agency": "City of Salem",
         "mode": "civic",
         "note": "Hourly official bid-board scan, with explicit receipt deadlines from source prose when the summary closing field is generic.",
-        "lastChecked": "2026-12-24T18:48:05Z",
-        "lastSuccess": "2026-12-20T01:00:24Z",
-        "nextRetryAt": "2026-12-25T00:48:05Z",
-        "consecutiveFailures": 15,
-        "error": "source network failure",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "degraded",
-        "retryPaused": true
+        "lastSuccess": "2026-12-20T01:00:24Z",
+        "error": "source network failure",
+        "consecutiveFailures": 16,
+        "nextRetryAt": "2026-12-25T12:08:20Z"
       },
       {
         "id": "laplata-bids",
@@ -7812,16 +7789,12 @@
         "agency": "Town of La Plata",
         "mode": "civic",
         "note": "Hourly town-owned listing scan; this does not replace eMMA coverage.",
-        "lastChecked": "2026-12-24T23:29:02Z",
-        "status": "checked",
+        "lastChecked": "2026-12-25T06:08:20Z",
+        "status": "degraded",
         "lastSuccess": "2026-12-24T23:29:02Z",
-        "listingCount": 0,
-        "matchingCount": 0,
-        "listingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checkedEmpty": true,
-        "collectionDurationMs": 470,
-        "consecutiveFailures": 0,
-        "listingChanged": false
+        "error": "source network failure",
+        "consecutiveFailures": 1,
+        "nextRetryAt": "2026-12-25T07:08:20Z"
       },
       {
         "id": "qac-bids",
@@ -7832,16 +7805,12 @@
         "agency": "Queen Anne’s County Government",
         "mode": "civic",
         "note": "Hourly official county listing scan; only relevant environmental titles are followed.",
-        "lastChecked": "2026-12-24T23:29:02Z",
-        "status": "checked",
+        "lastChecked": "2026-12-25T06:08:20Z",
+        "status": "degraded",
         "lastSuccess": "2026-12-24T23:29:02Z",
-        "listingCount": 0,
-        "matchingCount": 0,
-        "listingHash": "4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945",
-        "checkedEmpty": true,
-        "collectionDurationMs": 532,
-        "consecutiveFailures": 0,
-        "listingChanged": false
+        "error": "source network failure",
+        "consecutiveFailures": 1,
+        "nextRetryAt": "2026-12-25T07:08:20Z"
       },
       {
         "id": "suffolk-bids",
@@ -7852,14 +7821,14 @@
         "agency": "City of Suffolk",
         "mode": "civic",
         "note": "Hourly public city board scan; absence of matching notices is not comprehensive city procurement coverage.",
-        "lastChecked": "2026-12-24T23:29:02Z",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "checked",
-        "lastSuccess": "2026-12-24T23:29:02Z",
+        "lastSuccess": "2026-12-25T06:08:20Z",
         "listingCount": 3,
         "matchingCount": 0,
         "listingHash": "cde43475a54f6a2f5eeafe2324a69725acb7ecd90b5cfe034a4ee5ec064c671e",
         "checkedEmpty": false,
-        "collectionDurationMs": 271,
+        "collectionDurationMs": 405,
         "consecutiveFailures": 0,
         "listingChanged": false
       },
@@ -7872,18 +7841,29 @@
         "agency": "City of Falls Church",
         "mode": "civic",
         "note": "Hourly city-owned board scan; environmental titles are followed to official detail pages. No matching notice was present during the initial check. This is partial city coverage, not an eVA replacement.",
-        "lastChecked": "2026-12-24T18:48:05Z",
-        "lastSuccess": "2026-12-20T01:00:24Z",
-        "nextRetryAt": "2026-12-25T00:48:05Z",
-        "consecutiveFailures": 15,
-        "error": "source network failure",
+        "lastChecked": "2026-12-25T06:08:20Z",
         "status": "degraded",
-        "retryPaused": true
+        "lastSuccess": "2026-12-20T01:00:24Z",
+        "error": "source network failure",
+        "consecutiveFailures": 16,
+        "nextRetryAt": "2026-12-25T12:08:20Z"
       }
     ],
     "alerts": [
       {
+        "sourceId": "annapolis-bids",
+        "message": "source network failure"
+      },
+      {
         "sourceId": "danville-bids",
+        "message": "source network failure"
+      },
+      {
+        "sourceId": "warrenton-bids",
+        "message": "source network failure"
+      },
+      {
+        "sourceId": "frederick-bids",
         "message": "source network failure"
       },
       {
@@ -7891,7 +7871,15 @@
         "message": "Listing layout not recognized; zero results cannot be confirmed"
       },
       {
+        "sourceId": "franklin-bids",
+        "message": "source network failure"
+      },
+      {
         "sourceId": "harford-listing",
+        "message": "source network failure"
+      },
+      {
+        "sourceId": "caroline-bids",
         "message": "source network failure"
       },
       {
@@ -7899,11 +7887,23 @@
         "message": "source HTTP failure 403"
       },
       {
+        "sourceId": "wicomico-bids",
+        "message": "source network failure"
+      },
+      {
         "sourceId": "hampton-bids",
         "message": "source HTTP failure 403"
       },
       {
         "sourceId": "salem-bids",
+        "message": "source network failure"
+      },
+      {
+        "sourceId": "laplata-bids",
+        "message": "source network failure"
+      },
+      {
+        "sourceId": "qac-bids",
         "message": "source network failure"
       },
       {
